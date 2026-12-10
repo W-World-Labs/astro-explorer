@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-EP_PATH = REPO_ROOT / "data" / "scans" / "ep" / "ep_2062054034070717824.parquet"
+EP_PATH = REPO_ROOT / "data" / "2062054034070717824" / "ep_2062054034070717824.parquet"
 ZTF_PATH = REPO_ROOT / "data" / "2062054034070717824" / "ztf_snad_2062054034070717824.csv"
 OUT = REPO_ROOT / "figures" / "gaia_ztf_two_eclipses_2062054034070717824.png"
 
