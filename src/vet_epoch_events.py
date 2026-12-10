@@ -44,7 +44,25 @@ def characterize_ep(df: pd.DataFrame) -> dict:
     depth = g[deepest_i] - med
     deep = g > med + 0.5 * depth  # epochs deeper than half-depth
     n_deep = int(deep.sum())
-    span = float(yr[deep].max() - yr[deep].min()) if n_deep > 1 else 0.0
+
+    # Group deep epochs into distinct events: a baseline-level epoch in between
+    # proves two dips are separate events; gaps with no observations at all do
+    # not (a long eclipse can be sparsely sampled).
+    groups: list[list[int]] = []
+    for i in np.argsort(yr):
+        if not deep[i]:
+            continue
+        if groups:
+            prev = groups[-1][-1]
+            intervening = (yr > yr[prev]) & (yr < yr[i])
+            if not intervening.any() or deep[intervening].all():
+                groups[-1].append(int(i))
+                continue
+        groups.append([int(i)])
+    n_events = len(groups)
+    spans = [float(yr[gidx[-1]] - yr[gidx[0]]) if len(gidx) > 1 else 0.0 for gidx in groups]
+    span = max(spans) if spans else 0.0
+    deepest_group = next((gidx for gidx in groups if deepest_i in gidx), groups[-1] if groups else [])
 
     # baseline scatter excluding deep epochs
     base = g[~deep]
@@ -62,10 +80,20 @@ def characterize_ep(df: pd.DataFrame) -> dict:
     base_flags = sorted(set(int(x) for x in flags[~deep]))
     flag_anomaly = any(f not in base_flags for f in deep_flags)
 
-    # symmetry: time from first half-depth crossing to deepest vs deepest to last
-    if n_deep > 1:
-        t_first = float(yr[deep][0]); t_last = float(yr[deep][-1]); t_deep = float(yr[deepest_i])
-        asym = (t_deep - t_first) / max(t_last - t_deep, 1e-6)
+    # symmetry within the deepest event: time from first half-depth crossing to
+    # deepest vs deepest to last. Only meaningful when baseline observations
+    # bracket the event on both sides; if the series starts or ends inside the
+    # event, ingress or egress was never observed and the ratio is a fabrication.
+    if len(deepest_group) > 1:
+        first_deep = deepest_group[0]
+        last_deep = deepest_group[-1]
+        ingress_observed = bool((yr < yr[first_deep]).any() and (~deep[yr < yr[first_deep]]).any())
+        egress_observed = bool((yr > yr[last_deep]).any() and (~deep[yr > yr[last_deep]]).any())
+        if ingress_observed and egress_observed:
+            t_first = float(yr[first_deep]); t_last = float(yr[last_deep]); t_deep = float(yr[deepest_i])
+            asym = (t_deep - t_first) / max(t_last - t_deep, 1e-6)
+        else:
+            asym = float("nan")
     else:
         asym = float("nan")
 
@@ -73,6 +101,7 @@ def characterize_ep(df: pd.DataFrame) -> dict:
         "n_epochs": len(df),
         "depth_g": float(depth),
         "n_deep_half": n_deep,
+        "n_events": n_events,
         "event_span_yr": span,
         "baseline_std": base_std,
         "deep_dcolor_bprp": dcolor,
@@ -83,8 +112,11 @@ def characterize_ep(df: pd.DataFrame) -> dict:
 
 
 def query_neighbors(ra: float, dec: float, radius_arcsec: float = 10.0) -> dict:
+    # The cone contains the target itself, so per-row positions are required to
+    # exclude it: an aggregate MIN(mag) would report the target as its own
+    # brightest neighbor whenever nothing brighter is nearby.
     q = (
-        f"SELECT COUNT(*) AS n, MIN(phot_g_mean_mag) AS brightest "
+        f"SELECT ra, dec, phot_g_mean_mag "
         f"FROM gaiadr4.gaia_source "
         f"WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', {ra}, {dec}, {radius_arcsec/3600.0})) = 1"
     )
@@ -93,8 +125,17 @@ def query_neighbors(ra: float, dec: float, radius_arcsec: float = 10.0) -> dict:
         if r.status_code == 200 and not r.text.startswith("<"):
             lines = r.text.strip().splitlines()
             if len(lines) >= 2:
-                parts = lines[1].split(",")
-                return {"neighbors_10as": int(parts[0]) - 1, "neighbor_brightest_g": float(parts[1]) if parts[1] else float("nan")}
+                rows = [l.split(",") for l in lines[1:] if l.strip()]
+                cosd = np.cos(np.radians(dec))
+                neighbors = []
+                for rra, rdec, rmag in rows:
+                    dra = (float(rra) - ra) * cosd
+                    ddec = float(rdec) - dec
+                    dist_as = 3600.0 * float(np.hypot(dra, ddec))
+                    if dist_as > 0.5:  # exclude the target itself
+                        neighbors.append(float(rmag) if rmag else float("nan"))
+                brightest = float(np.nanmin(neighbors)) if neighbors else float("nan")
+                return {"neighbors_10as": len(neighbors), "neighbor_brightest_g": brightest}
     except Exception:
         pass
     return {"neighbors_10as": -1, "neighbor_brightest_g": float("nan")}
@@ -111,7 +152,11 @@ def main() -> None:
     cand = pd.read_csv(args.candidates)
     if args.astrometry.exists():
         astro = pd.read_csv(args.astrometry)
-        cand = cand.merge(astro, on="source_id", how="left")
+        # pandas renames overlapping columns to ra_x/ra_y on merge, which would
+        # silently disable the neighbor check below; keep the candidate CSV's
+        # own copy of any shared column instead.
+        overlap = [c for c in astro.columns if c in cand.columns and c != "source_id"]
+        cand = cand.merge(astro.drop(columns=overlap), on="source_id", how="left")
     if args.max_candidates:
         cand = cand.head(args.max_candidates)
 
@@ -146,6 +191,13 @@ def main() -> None:
 
     if rows:
         out = pd.DataFrame(rows)
+        # Upsert into any existing report instead of overwriting it: partial
+        # runs (--max-candidates, fetch failures) must not erase rows saved by
+        # earlier runs.
+        if OUT_PATH.exists():
+            prev = pd.read_csv(OUT_PATH)
+            prev = prev[~prev["source_id"].isin(out["source_id"])]
+            out = pd.concat([prev, out], ignore_index=True)
         out.to_csv(OUT_PATH, index=False)
         print(f"\nSaved {len(out)} vetted candidates -> {OUT_PATH}", flush=True)
 
