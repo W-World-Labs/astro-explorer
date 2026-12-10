@@ -57,12 +57,12 @@ def main() -> None:
     gs = GridSpec(2, 2, figure=fig, hspace=0.32, wspace=0.26, left=0.065, right=0.97, top=0.90, bottom=0.075)
 
     fig.suptitle(
-        "Gaia DR4 2172315843236829312 (2MASS J21203024+5152190) — 520-Day 2.15 mag (86%) Blackout & Dust Disk",
+        "Gaia DR4 2172315843236829312 (2MASS J21203024+5152190) — 520-Day 2.15 mag (86%) Blackout Candidate",
         fontsize=12.5, fontweight="bold", color="#0f172a", y=0.965,
     )
     fig.text(
         0.5, 0.932,
-        "RA 320.1260°  Dec +51.8719°  |  d = 1.71 ± 0.13 kpc (ϖ = 0.585 ± 0.043 mas, RUWE = 1.015)  |  Teff = 4840 K  |  AllWISE W1−W4 = +6.72 mag",
+        "RA 320.1260°  Dec +51.8719°  |  d = 1.71 ± 0.13 kpc (ϖ = 0.585 ± 0.043 mas, RUWE = 1.015)  |  Teff = 4840 K  |  AllWISE W1−W4 = +6.72 mag (halo-contam.)",
         ha="center", fontsize=9.2, color="#475569",
     )
 
@@ -169,8 +169,8 @@ def main() -> None:
     for wl, lf, col in zip(wls, lamFlams, cols):
         ax4.scatter([wl], [lf], s=44, color=col, edgecolors="white", linewidths=0.5, zorder=5)
     ax4.annotate(
-        "Massive mid-IR dust disk\nW3=9.83, W4=5.56\n(W1−W4 = +6.72 mag)", xy=(22.09, lamFlams[-1]), xytext=(4.2, 2.2e-11),
-        arrowprops=dict(arrowstyle="->", color="#dc2626", lw=1.2), fontsize=8, color="#991b1b", fontweight="bold",
+        "Strong mid-IR excess\nW3=9.83, W4=5.56 (W1−W4=+6.72)\ncaveat: AllWISE cc_flags=0hHH\n(W3/W4 halo-contaminated)", xy=(22.09, lamFlams[-1]), xytext=(3.8, 2.2e-11),
+        arrowprops=dict(arrowstyle="->", color="#dc2626", lw=1.2), fontsize=7.6, color="#991b1b", fontweight="bold",
     )
     ax4.set_xlim(0.38, 30.0)
     ax4.set_ylim(2e-13, 1.2e-10)
