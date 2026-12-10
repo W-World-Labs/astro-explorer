@@ -26,16 +26,21 @@ def main() -> None:
     print(f"multi-band survivors: {len(multi)} of {len(df)} -> {FILTERED}", flush=True)
 
     print("\n-- fetching astrometry --", flush=True)
-    subprocess.run(
+    r1 = subprocess.run(
         [sys.executable, str(REPO_ROOT / "src" / "fetch_astrometry.py"), "--candidates", str(FILTERED)],
         check=False,
     )
 
     print("\n-- catalog novelty vetting --", flush=True)
-    subprocess.run(
+    r2 = subprocess.run(
         [sys.executable, str(REPO_ROOT / "src" / "vet_dippers.py"), "--csv", str(FILTERED)],
         check=False,
     )
+
+    if r1.returncode != 0 or r2.returncode != 0:
+        raise SystemExit(
+            f"post-scan pipeline failed: fetch_astrometry rc={r1.returncode}, vet_dippers rc={r2.returncode}"
+        )
 
 
 if __name__ == "__main__":
