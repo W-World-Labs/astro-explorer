@@ -169,9 +169,11 @@ def main() -> None:
     for wl, lf, col in zip(wls, lamFlams, cols):
         ax4.scatter([wl], [lf], s=44, color=col, edgecolors="white", linewidths=0.5, zorder=5)
     ax4.annotate(
-        "Strong mid-IR excess\nW3=9.83, W4=5.56 (W1−W4=+6.72)\ncaveat: AllWISE cc_flags=0hHH\n(W3/W4 halo-contaminated)", xy=(22.09, lamFlams[-1]), xytext=(3.8, 2.2e-11),
+        "W3=9.83, W4=5.56 — ARTIFACT\ncc_flags=0hHH: no point source at\ntarget in W4 atlas image (halo of\nbright neighbor + cirrus)", xy=(22.09, lamFlams[-1]), xytext=(3.6, 2.2e-11),
         arrowprops=dict(arrowstyle="->", color="#dc2626", lw=1.2), fontsize=7.6, color="#991b1b", fontweight="bold",
     )
+    # mark W3/W4 points as contaminated (hollow)
+    ax4.scatter([wls[-2], wls[-1]], [lamFlams[-2], lamFlams[-1]], s=110, facecolors="none", edgecolors="#dc2626", linewidths=1.2, zorder=6)
     ax4.set_xlim(0.38, 30.0)
     ax4.set_ylim(2e-13, 1.2e-10)
     ax4.set_xlabel("Wavelength λ (μm)")
