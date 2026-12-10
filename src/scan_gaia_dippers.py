@@ -139,7 +139,9 @@ def main() -> None:
     failures = load_failures()
     n_scanned = 0
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+    interrupted = False
+    pool = ThreadPoolExecutor(max_workers=args.workers)
+    try:
         fut_map = {pool.submit(scan_shard, p, sz): p for p, sz in todo}
         for fut in as_completed(fut_map):
             rel = fut_map[fut]
@@ -159,16 +161,33 @@ def main() -> None:
                 rate = n_scanned / (time.time() - t0)
                 eta = (len(todo) - n_scanned) / rate if rate > 0 else -1
                 print(f"{n_scanned}/{len(todo)} shards, {state['candidate_rows']} candidates, ETA {eta/60:.1f} min", flush=True)
+    except KeyboardInterrupt:
+        # Cancel queued shards instead of letting the executor drain them
+        # with no consumer left to save their results.
+        interrupted = True
+        print("\nInterrupted: cancelling queued shards, checkpointing progress...", flush=True)
+        for fut in fut_map:
+            fut.cancel()
+        save_state(state)
+    finally:
+        pool.shutdown(wait=not interrupted, cancel_futures=True)
     save_state(state)
     print(f"Scan pass complete in {(time.time()-t0)/60:.1f} min: {state['candidate_rows']} candidate rows, {len(failures)} failures", flush=True)
 
     if CANDIDATES_PATH.exists():
         df = pd.read_csv(CANDIDATES_PATH)
+        # Shards rescanned after an interrupted checkpoint append duplicate
+        # rows; collapse them here so every source appears exactly once.
+        df = df.drop_duplicates(subset=["source_id"])
         df["dip_g"] = df["max_mag_g_fov"] - df["median_mag_g_fov"]
         df["dip_bp"] = df["max_mag_bp"] - df["median_mag_bp"]
         df["dip_rp"] = df["max_mag_rp"] - df["median_mag_rp"]
         df = df.sort_values("dip_g", ascending=False)
-        df.to_csv(CANDIDATES_PATH, index=False)
+        # Atomic rewrite: a truncation here must not destroy the accumulated
+        # candidates, since the checkpoint already marks those shards done.
+        tmp_path = CANDIDATES_PATH.with_suffix(".csv.tmp")
+        df.to_csv(tmp_path, index=False)
+        tmp_path.replace(CANDIDATES_PATH)
         print(f"Final candidates sorted by depth: {len(df)} -> {CANDIDATES_PATH}", flush=True)
         print(df.head(15)[["source_id", "median_mag_g_fov", "dip_g", "iqr_mag_g_fov", "abbe_mag_g_fov"]].to_string(index=False), flush=True)
 

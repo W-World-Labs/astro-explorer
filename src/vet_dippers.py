@@ -128,6 +128,23 @@ def main() -> None:
 
     if args.csv:
         df = pd.read_csv(args.csv)
+        # Scan exports carry median_mag_g_fov instead of phot_g_mean_mag and
+        # store coordinates in the sibling astrometry file; merge when needed.
+        if "ra" not in df.columns or "dec" not in df.columns:
+            astro_path = args.csv.parent / "dipper_scan_astrometry.csv"
+            if astro_path.exists():
+                df = df.merge(pd.read_csv(astro_path), on="source_id", how="left")
+        if "phot_g_mean_mag" not in df.columns and "median_mag_g_fov" in df.columns:
+            df["phot_g_mean_mag"] = df["median_mag_g_fov"]
+        if "dip_g" not in df.columns and {"max_mag_g_fov", "median_mag_g_fov"} <= set(df.columns):
+            df["dip_g"] = df["max_mag_g_fov"] - df["median_mag_g_fov"]
+        missing = {"ra", "dec", "phot_g_mean_mag", "dip_g"} - set(df.columns)
+        if missing:
+            raise SystemExit(
+                f"CSV is missing required columns {sorted(missing)}; run src/fetch_astrometry.py first "
+                "or provide a CSV with ra, dec, phot_g_mean_mag, dip_g."
+            )
+        df = df.dropna(subset=["ra", "dec"])
         candidates = [
             (int(r.source_id), float(r.ra), float(r.dec), float(r.phot_g_mean_mag), float(r.dip_g))
             for r in df.itertuples()
