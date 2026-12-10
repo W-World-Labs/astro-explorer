@@ -46,15 +46,22 @@ COLUMNS = [
     "in_vari_eclipsing_binary", "in_vari_yso", "in_vari_long_period_variable",
 ]
 
-# Selection: deep achromatic fading, quiescent baseline, no brightening,
+# Selection: deep multi-band fading, quiescent baseline, no brightening,
 # temporally coherent (low abbe), missed by Gaia EB/YSO/LPV classifiers.
+# BP/RP dip requirements confirm the dimming is genuinely multi-band
+# (astrophysical) rather than a G-band-only processing artifact; thresholds
+# are looser than dip_g to allow color-dependent (non-gray) obscuration.
 def select(df: pd.DataFrame) -> pd.DataFrame:
     dip_g = df["max_mag_g_fov"] - df["median_mag_g_fov"]
+    dip_bp = df["max_mag_bp"] - df["median_mag_bp"]
+    dip_rp = df["max_mag_rp"] - df["median_mag_rp"]
     rise_g = df["median_mag_g_fov"] - df["min_mag_g_fov"]
     mask = (
         df["median_mag_g_fov"].between(9.0, 18.5)
         & (df["num_selected_g_fov"] >= 35)
         & (dip_g > 1.4)
+        & (dip_bp > 0.8)
+        & (dip_rp > 0.8)
         & (rise_g < 0.35)
         & (df["iqr_mag_g_fov"] < 0.12)
         & (df["abbe_mag_g_fov"] < 0.65)
