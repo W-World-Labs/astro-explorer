@@ -127,13 +127,16 @@ def query_neighbors(ra: float, dec: float, radius_arcsec: float = 10.0) -> dict:
             if len(lines) >= 2:
                 rows = [l.split(",") for l in lines[1:] if l.strip()]
                 cosd = np.cos(np.radians(dec))
-                neighbors = []
+                keyed = []
                 for rra, rdec, rmag in rows:
                     dra = (float(rra) - ra) * cosd
                     ddec = float(rdec) - dec
                     dist_as = 3600.0 * float(np.hypot(dra, ddec))
-                    if dist_as > 0.5:  # exclude the target itself
-                        neighbors.append(float(rmag) if rmag else float("nan"))
+                    keyed.append((dist_as, float(rmag) if rmag else float("nan")))
+                # exclude only the single nearest row (the target itself); any
+                # additional close companion is a genuine blending risk and counts
+                keyed.sort()
+                neighbors = [m for _, m in keyed[1:]]
                 brightest = float(np.nanmin(neighbors)) if neighbors else float("nan")
                 return {"neighbors_10as": len(neighbors), "neighbor_brightest_g": brightest}
     except Exception:

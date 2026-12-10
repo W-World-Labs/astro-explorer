@@ -33,7 +33,7 @@ def load_neowise():
         except (ValueError, IndexError):
             pass
     mjd = np.array([x[0] for x in out]); w1 = np.array([x[1] for x in out])
-    return 2014.0 + (mjd - 55665.0) / 365.25, w1
+    return 2000.0 + (mjd - 51544.0) / 365.25, w1  # MJD 51544 = 2000-01-01
 
 
 def main() -> None:
