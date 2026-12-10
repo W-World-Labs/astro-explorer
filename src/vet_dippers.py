@@ -144,6 +144,13 @@ def main() -> None:
                 f"CSV is missing required columns {sorted(missing)}; run src/fetch_astrometry.py first "
                 "or provide a CSV with ra, dec, phot_g_mean_mag, dip_g."
             )
+        unmatched = df[df["ra"].isna() | df["dec"].isna()]["source_id"].tolist()
+        if unmatched:
+            print(
+                f"WARNING: skipping {len(unmatched)} candidates with no astrometry match: "
+                + ", ".join(str(int(s)) for s in unmatched),
+                flush=True,
+            )
         df = df.dropna(subset=["ra", "dec"])
         candidates = [
             (int(r.source_id), float(r.ra), float(r.dec), float(r.phot_g_mean_mag), float(r.dip_g))

@@ -172,7 +172,8 @@ def main() -> None:
     finally:
         pool.shutdown(wait=not interrupted, cancel_futures=True)
     save_state(state)
-    print(f"Scan pass complete in {(time.time()-t0)/60:.1f} min: {state['candidate_rows']} candidate rows, {len(failures)} failures", flush=True)
+    completion = "partial (interrupted)" if interrupted else "complete"
+    print(f"Scan pass {completion} in {(time.time()-t0)/60:.1f} min: {state['candidate_rows']} candidate rows, {len(failures)} failures", flush=True)
 
     if CANDIDATES_PATH.exists():
         df = pd.read_csv(CANDIDATES_PATH)
@@ -190,6 +191,11 @@ def main() -> None:
         tmp_path.replace(CANDIDATES_PATH)
         print(f"Final candidates sorted by depth: {len(df)} -> {CANDIDATES_PATH}", flush=True)
         print(df.head(15)[["source_id", "median_mag_g_fov", "dip_g", "iqr_mag_g_fov", "abbe_mag_g_fov"]].to_string(index=False), flush=True)
+
+    if interrupted:
+        # Salvaged results are exported above, but a partial scan must not
+        # report success to calling scripts.
+        raise SystemExit(130)
 
 
 if __name__ == "__main__":
