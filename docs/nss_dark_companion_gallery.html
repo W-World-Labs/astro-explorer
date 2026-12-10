@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>Gaia DR4 暗伴星候选体画廊</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:system-ui,sans-serif;margin:0;padding:24px;line-height:1.5}
+h1{font-size:22px} h2{font-size:17px;margin-top:28px} h3{font-size:14px;margin:0 0 8px}
+.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:14px 16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:4px 18px;font-size:12.5px}
+.grid b{color:#8b949e;display:block;font-size:11px}
+.badge{font-size:10.5px;border-radius:8px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.badge.none{background:#ff596433;color:#ff8a93;border:1px solid #ff5964}
+.badge.known{background:#5aa9e622;color:#8ec8f5;border:1px solid #5aa9e6}
+.badge.t1{background:#ffb34722;color:#ffcf87;border:1px solid #ffb347}
+.badge.t2{background:#5aa9e622;color:#8ec8f5;border:1px solid #5aa9e6}
+table{border-collapse:collapse;font-size:11.5px;width:100%}
+th,td{border-bottom:1px solid #21262d;padding:4px 8px;text-align:right;white-space:nowrap}
+th{color:#8b949e;position:sticky;top:0;background:#0d1117}
+td:first-child,th:first-child{text-align:left}
+tr.t1 td{background:#ffb34708}
+.note{color:#8b949e;font-size:12px;max-width:900px}
+.legend span{font-size:11.5px;margin-right:14px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+</style></head><body>
+<h1>Gaia DR4 暗伴星候选体画廊（首轮挖掘，2026-12-11）</h1>
+<p class="note">来源：gaiadr4.nss_masses ⋈ nss_two_body_orbit ⋈ gaia_source。筛选：m2 下限 &gt; 2 M☉、通量比上限 &lt; 0.15、
+轨道显著度 &gt; 20σ、m2 &gt; m1（伴星若是正常恒星应比主星更亮，但测光/光谱中不可见 → 暗）。已排除官方
+bh_two_body_orbit 126 条。共 114 个候选（Tier-1 矮星主星 49 个；SIMBAD 完全无记录 9 个）。
+<b>诚实声明</b>：全部为候选级别，主星演化状态与消光是主要系统误差；光谱证认（SB1 复测 + 椭圆光变检验）是决定性的下一步。</p>
+<h2>m1–m2 质量图</h2>
+<div class="legend"><span><span class="dot" style="background:#ff5964"></span>Tier-1 且 SIMBAD 无记录</span>
+<span><span class="dot" style="background:#ffb347"></span>Tier-1</span>
+<span><span class="dot" style="background:#c8ff4d"></span>Tier-2 且 SIMBAD 无记录</span>
+<span><span class="dot" style="background:#5aa9e6"></span>Tier-2</span></div>
+<svg viewBox="0 0 900 520" width="100%" style="max-width:900px;background:#141821;border-radius:8px">
+<line x1="60" y1="460" x2="840" y2="460" stroke="#888"/>
+<line x1="60" y1="60" x2="60" y2="460" stroke="#888"/>
+<text x="450.0" y="508" fill="#ccc" text-anchor="middle" font-size="14">主星质量 m1 (M☉)</text>
+<text x="16" y="260.0" fill="#ccc" text-anchor="middle" font-size="14" transform="rotate(-90 16 260.0)">伴星质量 m2 (M☉)</text><text x="185" y="476" fill="#999" font-size="11" text-anchor="middle">1</text><text x="310" y="476" fill="#999" font-size="11" text-anchor="middle">2</text><text x="435" y="476" fill="#999" font-size="11" text-anchor="middle">3</text><text x="560" y="476" fill="#999" font-size="11" text-anchor="middle">4</text><text x="685" y="476" fill="#999" font-size="11" text-anchor="middle">5</text><text x="810" y="476" fill="#999" font-size="11" text-anchor="middle">6</text><text x="54" y="365" fill="#999" font-size="11" text-anchor="end">2</text><line x1="60" y1="361" x2="840" y2="361" stroke="#333"/><text x="54" y="266" fill="#999" font-size="11" text-anchor="end">4</text><line x1="60" y1="262" x2="840" y2="262" stroke="#333"/><text x="54" y="167" fill="#999" font-size="11" text-anchor="end">6</text><line x1="60" y1="163" x2="840" y2="163" stroke="#333"/><text x="54" y="68" fill="#999" font-size="11" text-anchor="end">8</text><line x1="60" y1="64" x2="840" y2="64" stroke="#333"/><line x1="60" y1="391" x2="840" y2="391" stroke="#ff5964" stroke-dasharray="6 4"/><text x="836" y="386" fill="#ff5964" font-size="11" text-anchor="end">白矮星上限 1.4 M☉</text><circle cx="802.9" cy="91.6" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2165577215661667840 m1=5.94 m2=7.45±(7.06,7.93) P=453.5d</title></circle><circle cx="790.4" cy="146.0" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5350435825181969408 m1=5.84 m2=6.35±(6.06,6.63) P=1529.6d</title></circle><circle cx="759.1" cy="149.4" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5258280842214814336 m1=5.59 m2=6.28±(5.67,6.95) P=2003.2d</title></circle><circle cx="712.8" cy="171.2" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 1972851209762785664 m1=5.22 m2=5.84±(5.42,6.39) P=140.8d</title></circle><circle cx="574.0" cy="189.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5313528758879725952 m1=4.11 m2=5.47±(5.13,5.84) P=88.5d</title></circle><circle cx="525.2" cy="216.2" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2053893497434322048 m1=3.72 m2=4.93±(4.52,5.32) P=665.8d</title></circle><circle cx="587.8" cy="207.3" r="4.5" fill="#c8ff4d" fill-opacity="0.75"><title>DR4 5256805503783961472 m1=4.22 m2=5.11±(4.48,5.91) P=855.8d</title></circle><circle cx="561.5" cy="213.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 3033304851628835072 m1=4.01 m2=4.98±(4.43,5.57) P=484.7d</title></circle><circle cx="555.2" cy="223.1" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5818874988883127552 m1=3.96 m2=4.79±(4.16,5.59) P=88.2d</title></circle><circle cx="576.5" cy="238.5" r="4.5" fill="#c8ff4d" fill-opacity="0.75"><title>DR4 5529423845581864192 m1=4.13 m2=4.48±(3.97,5.07) P=1603.2d</title></circle><circle cx="489.0" cy="261.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5529851830485548288 m1=3.43 m2=4.01±(3.87,4.15) P=250.8d</title></circle><circle cx="505.2" cy="254.8" r="4.5" fill="#c8ff4d" fill-opacity="0.75"><title>DR4 5851902870766894208 m1=3.56 m2=4.15±(3.83,4.55) P=90.3d</title></circle><circle cx="530.2" cy="254.8" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 196406419202392192 m1=3.76 m2=4.15±(3.82,4.47) P=318.8d</title></circle><circle cx="560.2" cy="251.8" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 4513406382060253440 m1=4.0 m2=4.21±(3.66,4.82) P=1314.5d</title></circle><circle cx="471.4" cy="275.0" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 180549365585406848 m1=3.29 m2=3.74±(3.51,3.96) P=942.7d</title></circle><circle cx="411.4" cy="285.4" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5335226727540945536 m1=2.81 m2=3.53±(3.35,3.72) P=196.1d</title></circle><circle cx="487.7" cy="273.6" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 6024068425841797760 m1=3.42 m2=3.77±(3.33,4.25) P=1067.3d</title></circle><circle cx="452.7" cy="284.4" r="4.5" fill="#c8ff4d" fill-opacity="0.75"><title>DR4 3105724558644916736 m1=3.14 m2=3.55±(3.17,4.14) P=1023.0d</title></circle><circle cx="412.7" cy="283.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 4041358994821066112 m1=2.82 m2=3.57±(3.16,4.02) P=1134.4d</title></circle><circle cx="442.7" cy="294.3" r="4.5" fill="#c8ff4d" fill-opacity="0.75"><title>DR4 2216400865032605184 m1=3.06 m2=3.35±(3.12,3.57) P=479.4d</title></circle><circle cx="365.1" cy="307.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2594762641717531008 m1=2.44 m2=3.08±(2.97,3.19) P=259.0d</title></circle><circle cx="337.6" cy="306.2" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 3105826332188487808 m1=2.22 m2=3.11±(2.92,3.3) P=1856.2d</title></circle><circle cx="360.1" cy="310.2" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2076299856476070784 m1=2.4 m2=3.03±(2.9,3.21) P=652.2d</title></circle><circle cx="373.9" cy="306.2" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5253757451393585792 m1=2.51 m2=3.11±(2.88,3.36) P=538.0d</title></circle><circle cx="355.1" cy="311.1" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5355521989855945088 m1=2.36 m2=3.01±(2.87,3.16) P=1160.4d</title></circle><circle cx="402.7" cy="301.3" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5355327037020371200 m1=2.74 m2=3.21±(2.86,3.58) P=911.7d</title></circle><circle cx="390.2" cy="304.2" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 510201815097658368 m1=2.64 m2=3.15±(2.83,3.55) P=656.2d</title></circle><circle cx="357.6" cy="318.6" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 565172998431456384 m1=2.38 m2=2.86±(2.74,2.98) P=1206.6d</title></circle><circle cx="337.6" cy="299.8" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 6056512471390879360 m1=2.22 m2=3.24±(2.71,3.79) P=878.3d</title></circle><circle cx="372.7" cy="314.6" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 4504239959788703744 m1=2.5 m2=2.94±(2.71,3.17) P=1358.1d</title></circle><circle cx="385.2" cy="317.1" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 3355730619211871488 m1=2.6 m2=2.89±(2.7,3.09) P=1663.6d</title></circle><circle cx="343.9" cy="304.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5521458875975075328 m1=2.27 m2=3.14±(2.67,3.65) P=2734.5d</title></circle><circle cx="343.9" cy="318.1" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 453151352184752384 m1=2.27 m2=2.87±(2.67,3.07) P=1421.6d</title></circle><circle cx="381.4" cy="321.0" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5257444418789970944 m1=2.57 m2=2.81±(2.64,2.98) P=532.0d</title></circle><circle cx="378.9" cy="322.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5892485333870772992 m1=2.55 m2=2.78±(2.64,2.92) P=2021.1d</title></circle><circle cx="350.1" cy="323.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5851970559451458560 m1=2.32 m2=2.76±(2.62,2.91) P=2167.5d</title></circle><circle cx="331.4" cy="317.6" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5254059331720346240 m1=2.17 m2=2.88±(2.59,3.16) P=932.4d</title></circle><circle cx="353.9" cy="321.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2185984563776808448 m1=2.35 m2=2.8±(2.55,3.04) P=1580.4d</title></circle><circle cx="380.2" cy="322.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2132620694633811456 m1=2.56 m2=2.78±(2.55,2.97) P=226.2d</title></circle><circle cx="331.4" cy="332.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 1125337614021152256 m1=2.17 m2=2.57±(2.52,2.61) P=1322.3d</title></circle><circle cx="350.1" cy="329.4" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2003079082208934656 m1=2.32 m2=2.64±(2.47,2.82) P=2055.1d</title></circle><circle cx="332.6" cy="331.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2186484734187632640 m1=2.18 m2=2.59±(2.43,2.72) P=1356.5d</title></circle><circle cx="346.4" cy="333.4" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5535060526299103360 m1=2.29 m2=2.56±(2.43,2.69) P=498.8d</title></circle><circle cx="348.9" cy="335.4" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2007454623096222464 m1=2.31 m2=2.52±(2.43,2.62) P=490.2d</title></circle><circle cx="343.9" cy="334.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 559037787971715456 m1=2.27 m2=2.53±(2.42,2.64) P=2618.8d</title></circle><circle cx="192.6" cy="332.9" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5346401373417049856 m1=1.06 m2=2.57±(2.37,2.77) P=326.1d</title></circle><circle cx="351.4" cy="335.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2060900513246887424 m1=2.33 m2=2.51±(2.35,2.7) P=134.3d</title></circle><circle cx="240.1" cy="321.0" r="4.5" fill="#ff5964" fill-opacity="0.75"><title>DR4 4053415380338584704 m1=1.44 m2=2.81±(2.35,3.35) P=1227.7d</title></circle><circle cx="251.3" cy="340.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5645867899401140224 m1=1.53 m2=2.41±(2.35,2.48) P=1419.4d</title></circle><circle cx="382.7" cy="324.5" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5967248929089996928 m1=2.58 m2=2.74±(2.33,3.16) P=815.5d</title></circle><circle cx="245.1" cy="330.4" r="4.5" fill="#ff5964" fill-opacity="0.75"><title>DR4 5369309453349923456 m1=1.48 m2=2.62±(2.31,2.88) P=2287.7d</title></circle><circle cx="311.4" cy="335.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 425754408638966656 m1=2.01 m2=2.51±(2.3,2.73) P=407.7d</title></circle><circle cx="312.6" cy="342.3" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5531433581044795776 m1=2.02 m2=2.38±(2.3,2.48) P=1626.3d</title></circle><circle cx="275.1" cy="335.4" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2066093953320470784 m1=1.72 m2=2.52±(2.3,2.75) P=2755.8d</title></circle><circle cx="345.1" cy="337.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5612106531573025920 m1=2.28 m2=2.47±(2.3,2.65) P=1042.7d</title></circle><circle cx="281.4" cy="342.8" r="4.5" fill="#ff5964" fill-opacity="0.75"><title>DR4 5881004886319797248 m1=1.77 m2=2.37±(2.25,2.5) P=1789.9d</title></circle><circle cx="392.7" cy="313.1" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 210430307760009216 m1=2.66 m2=2.97±(2.25,3.97) P=105.4d</title></circle><circle cx="261.3" cy="346.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 372518765738404736 m1=1.61 m2=2.3±(2.23,2.35) P=1612.5d</title></circle><circle cx="343.9" cy="330.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 195401259418178176 m1=2.27 m2=2.61±(2.22,3.03) P=1938.9d</title></circle><circle cx="201.3" cy="332.9" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 436829754902240256 m1=1.13 m2=2.57±(2.22,2.94) P=1434.6d</title></circle><circle cx="266.3" cy="340.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2008799192675808640 m1=1.65 m2=2.42±(2.2,2.62) P=1281.3d</title></circle><circle cx="303.9" cy="347.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2058302676501183360 m1=1.95 m2=2.28±(2.2,2.36) P=259.9d</title></circle><circle cx="270.1" cy="342.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 3071653034054312064 m1=1.68 m2=2.38±(2.2,2.6) P=1288.1d</title></circle><circle cx="323.9" cy="346.8" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 3137643007535364992 m1=2.11 m2=2.29±(2.19,2.42) P=684.3d</title></circle><circle cx="328.9" cy="343.3" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5597884279947922816 m1=2.15 m2=2.36±(2.19,2.56) P=779.8d</title></circle><circle cx="231.3" cy="346.3" r="4.5" fill="#ff5964" fill-opacity="0.75"><title>DR4 6648697438221047680 m1=1.37 m2=2.3±(2.18,2.43) P=2259.3d</title></circle><circle cx="235.1" cy="344.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4299153377290229248 m1=1.4 m2=2.34±(2.18,2.52) P=1961.6d</title></circle><circle cx="260.1" cy="341.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2062567128039817088 m1=1.6 m2=2.4±(2.18,2.61) P=1686.9d</title></circle><circle cx="345.1" cy="337.9" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 1978322036037633152 m1=2.28 m2=2.47±(2.18,2.74) P=1617.8d</title></circle><circle cx="370.1" cy="329.0" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5252977034324502784 m1=2.48 m2=2.65±(2.17,3.19) P=1763.9d</title></circle><circle cx="232.6" cy="341.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5861356166869682816 m1=1.38 m2=2.39±(2.17,2.63) P=3998.3d</title></circle><circle cx="317.6" cy="344.3" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 419329378084075520 m1=2.06 m2=2.34±(2.17,2.53) P=407.2d</title></circle><circle cx="332.6" cy="338.8" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 2084247641915567872 m1=2.18 m2=2.45±(2.16,2.72) P=670.5d</title></circle><circle cx="282.6" cy="341.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4037418761901997952 m1=1.78 m2=2.4±(2.16,2.61) P=513.0d</title></circle><circle cx="278.9" cy="345.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4315548096451980288 m1=1.75 m2=2.31±(2.15,2.46) P=974.2d</title></circle><circle cx="267.6" cy="345.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 275157668236940928 m1=1.66 m2=2.32±(2.15,2.5) P=2095.3d</title></circle><circle cx="240.1" cy="346.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5930527469800412160 m1=1.44 m2=2.29±(2.14,2.44) P=1933.2d</title></circle><circle cx="262.6" cy="339.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 1871443351107023104 m1=1.62 m2=2.43±(2.14,2.72) P=2383.2d</title></circle><circle cx="321.4" cy="347.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5871231258745095808 m1=2.09 m2=2.27±(2.13,2.42) P=1837.4d</title></circle><circle cx="271.4" cy="347.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2173702572226785792 m1=1.69 m2=2.27±(2.13,2.4) P=1949.1d</title></circle><circle cx="282.6" cy="343.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5221921779370136192 m1=1.78 m2=2.36±(2.13,2.62) P=785.3d</title></circle><circle cx="307.6" cy="344.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4118061956768720640 m1=1.98 m2=2.34±(2.12,2.52) P=1382.9d</title></circle><circle cx="158.8" cy="345.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5864794958163896960 m1=0.79 m2=2.32±(2.11,2.62) P=231.5d</title></circle><circle cx="203.8" cy="346.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4519469364057123328 m1=1.15 m2=2.29±(2.11,2.6) P=1433.3d</title></circle><circle cx="202.6" cy="346.3" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5934672358137680000 m1=1.14 m2=2.3±(2.1,2.5) P=1553.5d</title></circle><circle cx="317.6" cy="347.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 4312158606986263040 m1=2.06 m2=2.27±(2.1,2.42) P=549.5d</title></circle><circle cx="311.4" cy="351.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 1978157452882825984 m1=2.01 m2=2.19±(2.1,2.29) P=1106.4d</title></circle><circle cx="311.4" cy="351.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 273865192310560896 m1=2.01 m2=2.19±(2.09,2.28) P=1643.3d</title></circle><circle cx="330.1" cy="346.8" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 4171322403097263744 m1=2.16 m2=2.29±(2.09,2.53) P=844.3d</title></circle><circle cx="307.6" cy="350.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5682227374533436672 m1=1.98 m2=2.21±(2.09,2.34) P=1764.9d</title></circle><circle cx="231.3" cy="349.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5825839604802711296 m1=1.37 m2=2.23±(2.09,2.37) P=855.6d</title></circle><circle cx="258.8" cy="347.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5236714260914792576 m1=1.59 m2=2.27±(2.09,2.44) P=1781.9d</title></circle><circle cx="297.6" cy="352.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2932639133263932928 m1=1.9 m2=2.17±(2.08,2.27) P=1648.4d</title></circle><circle cx="311.4" cy="352.7" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 4069081222008380800 m1=2.01 m2=2.17±(2.07,2.27) P=1147.7d</title></circle><circle cx="248.8" cy="352.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 119959433009694848 m1=1.51 m2=2.17±(2.07,2.26) P=119.9d</title></circle><circle cx="263.8" cy="350.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5601393577468667520 m1=1.63 m2=2.22±(2.06,2.38) P=2196.7d</title></circle><circle cx="318.9" cy="345.3" r="4.5" fill="#5aa9e6" fill-opacity="0.75"><title>DR4 5950919630929436160 m1=2.07 m2=2.32±(2.06,2.6) P=760.5d</title></circle><circle cx="182.6" cy="347.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 1856565210746081152 m1=0.98 m2=2.27±(2.06,2.48) P=340.4d</title></circle><circle cx="217.6" cy="352.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5416364152972856960 m1=1.26 m2=2.17±(2.05,2.28) P=1060.4d</title></circle><circle cx="252.6" cy="352.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 3435511354723993088 m1=1.54 m2=2.18±(2.05,2.3) P=1038.7d</title></circle><circle cx="262.6" cy="349.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 1968334862676928640 m1=1.62 m2=2.23±(2.05,2.4) P=386.3d</title></circle><circle cx="237.6" cy="355.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 403210297095722112 m1=1.42 m2=2.12±(2.05,2.2) P=1873.6d</title></circle><circle cx="255.1" cy="351.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5770513966358576256 m1=1.56 m2=2.2±(2.04,2.36) P=4199.7d</title></circle><circle cx="213.8" cy="347.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 2060937621765951616 m1=1.23 m2=2.28±(2.04,2.49) P=3282.5d</title></circle><circle cx="206.3" cy="346.8" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 1825574547828250240 m1=1.17 m2=2.29±(2.04,2.53) P=404.6d</title></circle><circle cx="163.8" cy="351.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5588248714102218496 m1=0.83 m2=2.2±(2.04,2.39) P=231.0d</title></circle><circle cx="222.6" cy="349.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4155593481284064640 m1=1.3 m2=2.24±(2.03,2.43) P=1251.2d</title></circle><circle cx="290.1" cy="356.6" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5972806921704829184 m1=1.84 m2=2.09±(2.02,2.16) P=1984.4d</title></circle><circle cx="258.8" cy="350.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 6052895245589647104 m1=1.59 m2=2.22±(2.02,2.43) P=1761.9d</title></circle><circle cx="247.6" cy="352.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 6463034802401431168 m1=1.5 m2=2.18±(2.02,2.33) P=2007.1d</title></circle><circle cx="236.3" cy="350.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 4519437581297542016 m1=1.41 m2=2.22±(2.02,2.42) P=1069.6d</title></circle><circle cx="235.1" cy="354.7" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5468674518174169984 m1=1.4 m2=2.13±(2.02,2.27) P=1113.4d</title></circle><circle cx="228.8" cy="348.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 1843241878589117696 m1=1.35 m2=2.26±(2.02,2.45) P=395.4d</title></circle><circle cx="302.6" cy="351.2" r="4.5" fill="#ffb347" fill-opacity="0.75"><title>DR4 5253746078319030400 m1=1.94 m2=2.2±(2.0,2.4) P=1807.4d</title></circle></svg>
+<h2>重点候选卡片</h2>
+
+<div class="card">
+  <h3>Gaia DR4 2165577215661667840 <span class="badge t2">Tier-2 大质量主星</span><span class="badge known">已编录类型</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 317.0985°, Dec 48.8893°</div>
+    <div><b>主星质量 m1</b> 5.94 M☉</div>
+    <div><b>暗伴星质量 m2</b> 7.45 M☉（7.06–7.93）</div>
+    <div><b>质量比 m2/m1</b> 1.25</div>
+    <div><b>轨道周期</b> 453.5 d，偏心率 0.28</div>
+    <div><b>通量比</b> 0.048（上限 0.084）</div>
+    <div><b>解类型</b> AstroSpectroSB1，显著度 43.1σ</div>
+    <div><b>测光</b> G=11.13，BP−RP=2.4，M<sub>G</sub>≈-2.12（未消光改正）</div>
+    <div><b>距离</b> ≈4463 pc（π=0.224 mas），E(BP−RP)=1.09</div>
+    <div><b>SIMBAD</b> ZTF J210823.63+485321.5(LP*,0.1&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 5350435825181969408 <span class="badge t2">Tier-2 大质量主星</span><span class="badge known">已编录类型</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 161.8841°, Dec -59.4090°</div>
+    <div><b>主星质量 m1</b> 5.84 M☉</div>
+    <div><b>暗伴星质量 m2</b> 6.35 M☉（6.06–6.63）</div>
+    <div><b>质量比 m2/m1</b> 1.09</div>
+    <div><b>轨道周期</b> 1529.6 d，偏心率 0.59</div>
+    <div><b>通量比</b> 0.052（上限 0.087）</div>
+    <div><b>解类型</b> Orbital，显著度 20.7σ</div>
+    <div><b>测光</b> G=13.14，BP−RP=2.46，M<sub>G</sub>≈-0.43（未消光改正）</div>
+    <div><b>距离</b> ≈5175 pc（π=0.193 mas），E(BP−RP)=2.01</div>
+    <div><b>SIMBAD</b> UCAC4 153-056278(SB*,0.1&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 5258280842214814336 <span class="badge t2">Tier-2 大质量主星</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 152.0577°, Dec -58.9435°</div>
+    <div><b>主星质量 m1</b> 5.59 M☉</div>
+    <div><b>暗伴星质量 m2</b> 6.28 M☉（5.67–6.95）</div>
+    <div><b>质量比 m2/m1</b> 1.12</div>
+    <div><b>轨道周期</b> 2003.2 d，偏心率 0.3</div>
+    <div><b>通量比</b> -0.016（上限 0.029）</div>
+    <div><b>解类型</b> Orbital，显著度 30.9σ</div>
+    <div><b>测光</b> G=11.43，BP−RP=1.89，M<sub>G</sub>≈-2.15（未消光改正）</div>
+    <div><b>距离</b> ≈5205 pc（π=0.192 mas），E(BP−RP)=1.34</div>
+    <div><b>SIMBAD</b> ASAS J100814-5856.6(cC*,0.1&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 1972851209762785664 <span class="badge t2">Tier-2 大质量主星</span><span class="badge known">已编录类型</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 327.4952°, Dec 43.9658°</div>
+    <div><b>主星质量 m1</b> 5.22 M☉</div>
+    <div><b>暗伴星质量 m2</b> 5.84 M☉（5.42–6.39）</div>
+    <div><b>质量比 m2/m1</b> 1.12</div>
+    <div><b>轨道周期</b> 140.8 d，偏心率 0.08</div>
+    <div><b>通量比</b> None（上限 0.0）</div>
+    <div><b>解类型</b> Orbital，显著度 21.8σ</div>
+    <div><b>测光</b> G=8.32，BP−RP=1.0，M<sub>G</sub>≈-3.59（未消光改正）</div>
+    <div><b>距离</b> ≈2410 pc（π=0.415 mas），E(BP−RP)=0.01</div>
+    <div><b>SIMBAD</b> HD 207739(SB*,0.1&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 5313528758879725952 <span class="badge t2">Tier-2 大质量主星</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 139.1559°, Dec -50.9355°</div>
+    <div><b>主星质量 m1</b> 4.11 M☉</div>
+    <div><b>暗伴星质量 m2</b> 5.47 M☉（5.13–5.84）</div>
+    <div><b>质量比 m2/m1</b> 1.33</div>
+    <div><b>轨道周期</b> 88.5 d，偏心率 0.1</div>
+    <div><b>通量比</b> None（上限 0.0）</div>
+    <div><b>解类型</b> Orbital，显著度 25.9σ</div>
+    <div><b>测光</b> G=10.04，BP−RP=0.91，M<sub>G</sub>≈-1.22（未消光改正）</div>
+    <div><b>距离</b> ≈1785 pc（π=0.56 mas），E(BP−RP)=1.02</div>
+    <div><b>SIMBAD</b> CD-50  3971(*,0.2&quot;); SS 201(Em*,1.2&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 2053893497434322048 <span class="badge t2">Tier-2 大质量主星</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 304.2961°, Dec 31.5550°</div>
+    <div><b>主星质量 m1</b> 3.72 M☉</div>
+    <div><b>暗伴星质量 m2</b> 4.93 M☉（4.52–5.32）</div>
+    <div><b>质量比 m2/m1</b> 1.33</div>
+    <div><b>轨道周期</b> 665.8 d，偏心率 0.09</div>
+    <div><b>通量比</b> 0.025（上限 0.045）</div>
+    <div><b>解类型</b> Orbital，显著度 50.7σ</div>
+    <div><b>测光</b> G=7.8，BP−RP=3.04，M<sub>G</sub>≈-3.08（未消光改正）</div>
+    <div><b>距离</b> ≈1496 pc（π=0.668 mas），E(BP−RP)=0.64</div>
+    <div><b>SIMBAD</b> V* V2012 Cyg(S*,0.0&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 5256805503783961472 <span class="badge t2">Tier-2 大质量主星</span><span class="badge none">SIMBAD 无记录</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 150.3612°, Dec -59.3077°</div>
+    <div><b>主星质量 m1</b> 4.22 M☉</div>
+    <div><b>暗伴星质量 m2</b> 5.11 M☉（4.48–5.91）</div>
+    <div><b>质量比 m2/m1</b> 1.21</div>
+    <div><b>轨道周期</b> 855.8 d，偏心率 0.15</div>
+    <div><b>通量比</b> None（上限 0.0）</div>
+    <div><b>解类型</b> Orbital，显著度 20.3σ</div>
+    <div><b>测光</b> G=14.96，BP−RP=2.61，M<sub>G</sub>≈0.94（未消光改正）</div>
+    <div><b>距离</b> ≈6376 pc（π=0.157 mas），E(BP−RP)=2.08</div>
+    <div><b>SIMBAD</b> NONE</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 3033304851628835072 <span class="badge t2">Tier-2 大质量主星</span><span class="badge known">已编录类型</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 112.3809°, Dec -13.4752°</div>
+    <div><b>主星质量 m1</b> 4.01 M☉</div>
+    <div><b>暗伴星质量 m2</b> 4.98 M☉（4.43–5.57）</div>
+    <div><b>质量比 m2/m1</b> 1.24</div>
+    <div><b>轨道周期</b> 484.7 d，偏心率 0.11</div>
+    <div><b>通量比</b> 0.041（上限 0.091）</div>
+    <div><b>解类型</b> AstroSpectroSB1，显著度 71.5σ</div>
+    <div><b>测光</b> G=8.06，BP−RP=1.43，M<sub>G</sub>≈-3.09（未消光改正）</div>
+    <div><b>距离</b> ≈1693 pc（π=0.59 mas），E(BP−RP)=0.03</div>
+    <div><b>SIMBAD</b> HD  59458(SB*,0.1&quot;)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 4053415380338584704 <span class="badge t1">Tier-1 矮星主星</span><span class="badge none">SIMBAD 无记录</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 265.0464°, Dec -34.2652°</div>
+    <div><b>主星质量 m1</b> 1.44 M☉</div>
+    <div><b>暗伴星质量 m2</b> 2.81 M☉（2.35–3.35）</div>
+    <div><b>质量比 m2/m1</b> 1.95</div>
+    <div><b>轨道周期</b> 1227.7 d，偏心率 0.03</div>
+    <div><b>通量比</b> -0.03（上限 0.047）</div>
+    <div><b>解类型</b> Orbital，显著度 46.3σ</div>
+    <div><b>测光</b> G=13.89，BP−RP=3.52，M<sub>G</sub>≈1.08（未消光改正）</div>
+    <div><b>距离</b> ≈3651 pc（π=0.274 mas），E(BP−RP)=1.63</div>
+    <div><b>SIMBAD</b> NONE</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Gaia DR4 5369309453349923456 <span class="badge t1">Tier-1 矮星主星</span><span class="badge none">SIMBAD 无记录</span></h3>
+  <div class="grid">
+    <div><b>位置</b> RA 177.6524°, Dec -50.6160°</div>
+    <div><b>主星质量 m1</b> 1.48 M☉</div>
+    <div><b>暗伴星质量 m2</b> 2.62 M☉（2.31–2.88）</div>
+    <div><b>质量比 m2/m1</b> 1.77</div>
+    <div><b>轨道周期</b> 2287.7 d，偏心率 0.12</div>
+    <div><b>通量比</b> 0.046（上限 0.089）</div>
+    <div><b>解类型</b> AstroSpectroSB1，显著度 44.0σ</div>
+    <div><b>测光</b> G=12.65，BP−RP=1.37，M<sub>G</sub>≈0.43（未消光改正）</div>
+    <div><b>距离</b> ≈2779 pc（π=0.36 mas），E(BP−RP)=0.13</div>
+    <div><b>SIMBAD</b> NONE</div>
+  </div>
+</div>
+<h2>全部 114 个候选（按 m2 下限排序）</h2>
+<div style="overflow-x:auto"><table>
+<tr><th>source_id</th><th>m1</th><th>m2 范围</th><th>m2/m1</th><th>P(d)</th><th>e</th><th>sig</th><th>解类型</th><th>G</th><th>dist(pc)</th><th>SIMBAD</th></tr>
+<tr><td>2165577215661667840</td><td>5.94</td><td>7.06–7.93</td><td>1.25</td><td>453.5</td><td>0.28</td><td>43.1</td><td>AstroSpectroSB1</td><td>11.13</td><td>4463</td><td>ZTF J210823.63+485321.5(LP*,0.1&quot;)</td></tr>
+<tr><td>5350435825181969408</td><td>5.84</td><td>6.06–6.63</td><td>1.09</td><td>1529.6</td><td>0.59</td><td>20.7</td><td>Orbital</td><td>13.14</td><td>5175</td><td>UCAC4 153-056278(SB*,0.1&quot;)</td></tr>
+<tr><td>5258280842214814336</td><td>5.59</td><td>5.67–6.95</td><td>1.12</td><td>2003.2</td><td>0.3</td><td>30.9</td><td>Orbital</td><td>11.43</td><td>5205</td><td>ASAS J100814-5856.6(cC*,0.1&quot;)</td></tr>
+<tr><td>1972851209762785664</td><td>5.22</td><td>5.42–6.39</td><td>1.12</td><td>140.8</td><td>0.08</td><td>21.8</td><td>Orbital</td><td>8.32</td><td>2410</td><td>HD 207739(SB*,0.1&quot;)</td></tr>
+<tr><td>5313528758879725952</td><td>4.11</td><td>5.13–5.84</td><td>1.33</td><td>88.5</td><td>0.1</td><td>25.9</td><td>Orbital</td><td>10.04</td><td>1785</td><td>CD-50  3971(*,0.2&quot;); SS 201(Em*,1.2&quot;)</td></tr>
+<tr><td>2053893497434322048</td><td>3.72</td><td>4.52–5.32</td><td>1.33</td><td>665.8</td><td>0.09</td><td>50.7</td><td>Orbital</td><td>7.8</td><td>1496</td><td>V* V2012 Cyg(S*,0.0&quot;)</td></tr>
+<tr><td>5256805503783961472</td><td>4.22</td><td>4.48–5.91</td><td>1.21</td><td>855.8</td><td>0.15</td><td>20.3</td><td>Orbital</td><td>14.96</td><td>6376</td><td>NONE</td></tr>
+<tr><td>3033304851628835072</td><td>4.01</td><td>4.43–5.57</td><td>1.24</td><td>484.7</td><td>0.11</td><td>71.5</td><td>AstroSpectroSB1</td><td>8.06</td><td>1693</td><td>HD  59458(SB*,0.1&quot;)</td></tr>
+<tr><td>5818874988883127552</td><td>3.96</td><td>4.16–5.59</td><td>1.21</td><td>88.2</td><td>0.02</td><td>23.0</td><td>AstroSpectroSB1</td><td>9.5</td><td>2239</td><td>HD 142677(SB*,0.1&quot;)</td></tr>
+<tr><td>5529423845581864192</td><td>4.13</td><td>3.97–5.07</td><td>1.09</td><td>1603.2</td><td>0.59</td><td>52.2</td><td>AstroSpectroSB1</td><td>13.2</td><td>4450</td><td>NONE</td></tr>
+<tr><td>5529851830485548288</td><td>3.43</td><td>3.87–4.15</td><td>1.17</td><td>250.8</td><td>0.37</td><td>80.6</td><td>AstroSpectroSB1</td><td>9.14</td><td>1225</td><td>CD-36  4749(EB*,0.0&quot;)</td></tr>
+<tr><td>5851902870766894208</td><td>3.56</td><td>3.83–4.55</td><td>1.17</td><td>90.3</td><td>0.0</td><td>20.4</td><td>AstroSpectroSB1</td><td>12.13</td><td>3735</td><td>NONE</td></tr>
+<tr><td>196406419202392192</td><td>3.76</td><td>3.82–4.47</td><td>1.11</td><td>318.8</td><td>0.04</td><td>21.6</td><td>AstroSpectroSB1</td><td>10.9</td><td>3665</td><td>UCAC4 671-040396(SB*,0.0&quot;)</td></tr>
+<tr><td>4513406382060253440</td><td>4.0</td><td>3.66–4.82</td><td>1.05</td><td>1314.5</td><td>0.55</td><td>70.6</td><td>AstroSpectroSB1</td><td>12.14</td><td>3321</td><td>UCAC4 536-093520(SB*,0.1&quot;)</td></tr>
+<tr><td>180549365585406848</td><td>3.29</td><td>3.51–3.96</td><td>1.14</td><td>942.7</td><td>0.1</td><td>103.7</td><td>AstroSpectroSB1</td><td>8.61</td><td>1105</td><td>HD 241325(*,0.1&quot;)</td></tr>
+<tr><td>5335226727540945536</td><td>2.81</td><td>3.35–3.72</td><td>1.26</td><td>196.1</td><td>0.01</td><td>41.8</td><td>AstroSpectroSB1</td><td>10.86</td><td>2630</td><td>TYC 8973-2330-1(SB*,0.1&quot;)</td></tr>
+<tr><td>6024068425841797760</td><td>3.42</td><td>3.33–4.25</td><td>1.1</td><td>1067.3</td><td>0.02</td><td>35.1</td><td>Orbital</td><td>11.38</td><td>2460</td><td>CD-33 11203(*,0.0&quot;)</td></tr>
+<tr><td>3105724558644916736</td><td>3.14</td><td>3.17–4.14</td><td>1.13</td><td>1023.0</td><td>0.35</td><td>35.5</td><td>AstroSpectroSB1</td><td>13.11</td><td>4926</td><td>NONE</td></tr>
+<tr><td>4041358994821066112</td><td>2.82</td><td>3.16–4.02</td><td>1.27</td><td>1134.4</td><td>0.22</td><td>42.9</td><td>AstroSpectroSB1</td><td>11.85</td><td>3887</td><td>2MASS J17425590-3458154(LP?,0.0&quot;)</td></tr>
+<tr><td>2216400865032605184</td><td>3.06</td><td>3.12–3.57</td><td>1.09</td><td>479.4</td><td>0.39</td><td>51.6</td><td>AstroSpectroSB1</td><td>11.79</td><td>3406</td><td>NONE</td></tr>
+<tr><td>2594762641717531008</td><td>2.44</td><td>2.97–3.19</td><td>1.26</td><td>259.0</td><td>0.28</td><td>25.1</td><td>Orbital</td><td>9.11</td><td>876</td><td>HD 213985(pA*,0.4&quot;)</td></tr>
+<tr><td>3105826332188487808</td><td>2.22</td><td>2.92–3.3</td><td>1.4</td><td>1856.2</td><td>0.64</td><td>81.2</td><td>AstroSpectroSB1</td><td>11.89</td><td>2602</td><td>CoRoT 102991663(SB*,0.0&quot;)</td></tr>
+<tr><td>2076299856476070784</td><td>2.4</td><td>2.9–3.21</td><td>1.26</td><td>652.2</td><td>0.25</td><td>70.1</td><td>AstroSpectroSB1</td><td>12.28</td><td>2745</td><td>Cl* NGC 6819      P      14(RG*,0.1&quot;); UCAC3 261-166340</td></tr>
+<tr><td>5253757451393585792</td><td>2.51</td><td>2.88–3.36</td><td>1.24</td><td>538.0</td><td>0.17</td><td>45.9</td><td>AstroSpectroSB1</td><td>12.65</td><td>4571</td><td>UCAC4 139-041645(SB*,0.1&quot;)</td></tr>
+<tr><td>5355521989855945088</td><td>2.36</td><td>2.87–3.16</td><td>1.28</td><td>1160.4</td><td>0.34</td><td>113.8</td><td>AstroSpectroSB1</td><td>12.31</td><td>2971</td><td>UCAC4 178-060329(SB*,0.1&quot;)</td></tr>
+<tr><td>5355327037020371200</td><td>2.74</td><td>2.86–3.58</td><td>1.17</td><td>911.7</td><td>0.36</td><td>36.0</td><td>AstroSpectroSB1</td><td>13.6</td><td>5313</td><td>—</td></tr>
+<tr><td>510201815097658368</td><td>2.64</td><td>2.83–3.55</td><td>1.19</td><td>656.2</td><td>0.01</td><td>54.7</td><td>AstroSpectroSB1</td><td>12.93</td><td>5041</td><td>—</td></tr>
+<tr><td>565172998431456384</td><td>2.38</td><td>2.74–2.98</td><td>1.2</td><td>1206.6</td><td>0.46</td><td>263.8</td><td>AstroSpectroSB1</td><td>9.12</td><td>619</td><td>—</td></tr>
+<tr><td>6056512471390879360</td><td>2.22</td><td>2.71–3.79</td><td>1.46</td><td>878.3</td><td>0.06</td><td>58.3</td><td>AstroSpectroSB1</td><td>10.98</td><td>3809</td><td>—</td></tr>
+<tr><td>4504239959788703744</td><td>2.5</td><td>2.71–3.17</td><td>1.18</td><td>1358.1</td><td>0.05</td><td>82.5</td><td>AstroSpectroSB1</td><td>12.57</td><td>4073</td><td>—</td></tr>
+<tr><td>3355730619211871488</td><td>2.6</td><td>2.7–3.09</td><td>1.11</td><td>1663.6</td><td>0.29</td><td>88.0</td><td>AstroSpectroSB1</td><td>10.65</td><td>2497</td><td>—</td></tr>
+<tr><td>5521458875975075328</td><td>2.27</td><td>2.67–3.65</td><td>1.38</td><td>2734.5</td><td>0.51</td><td>23.8</td><td>AstroSpectroSB1</td><td>11.88</td><td>4067</td><td>—</td></tr>
+<tr><td>453151352184752384</td><td>2.27</td><td>2.67–3.07</td><td>1.26</td><td>1421.6</td><td>0.13</td><td>94.4</td><td>AstroSpectroSB1</td><td>12.98</td><td>2775</td><td>—</td></tr>
+<tr><td>5257444418789970944</td><td>2.57</td><td>2.64–2.98</td><td>1.09</td><td>532.0</td><td>0.08</td><td>41.9</td><td>Orbital</td><td>12.57</td><td>3794</td><td>—</td></tr>
+<tr><td>5892485333870772992</td><td>2.55</td><td>2.64–2.92</td><td>1.09</td><td>2021.1</td><td>0.32</td><td>94.9</td><td>AstroSpectroSB1</td><td>10.99</td><td>1596</td><td>—</td></tr>
+<tr><td>5851970559451458560</td><td>2.32</td><td>2.62–2.91</td><td>1.19</td><td>2167.5</td><td>0.53</td><td>31.0</td><td>AstroSpectroSB1</td><td>11.62</td><td>2453</td><td>—</td></tr>
+<tr><td>5254059331720346240</td><td>2.17</td><td>2.59–3.16</td><td>1.33</td><td>932.4</td><td>0.17</td><td>83.3</td><td>AstroSpectroSB1</td><td>12.09</td><td>3054</td><td>—</td></tr>
+<tr><td>2185984563776808448</td><td>2.35</td><td>2.55–3.04</td><td>1.19</td><td>1580.4</td><td>0.6</td><td>160.9</td><td>AstroSpectroSB1</td><td>9.02</td><td>978</td><td>—</td></tr>
+<tr><td>2132620694633811456</td><td>2.56</td><td>2.55–2.97</td><td>1.09</td><td>226.2</td><td>0.37</td><td>129.5</td><td>AstroSpectroSB1</td><td>6.97</td><td>293</td><td>—</td></tr>
+<tr><td>1125337614021152256</td><td>2.17</td><td>2.52–2.61</td><td>1.18</td><td>1322.3</td><td>0.1</td><td>463.8</td><td>AstroSpectroSB1</td><td>8.54</td><td>454</td><td>—</td></tr>
+<tr><td>2003079082208934656</td><td>2.32</td><td>2.47–2.82</td><td>1.14</td><td>2055.1</td><td>0.1</td><td>61.3</td><td>AstroSpectroSB1</td><td>12.23</td><td>2989</td><td>—</td></tr>
+<tr><td>2186484734187632640</td><td>2.18</td><td>2.43–2.72</td><td>1.18</td><td>1356.5</td><td>0.09</td><td>122.8</td><td>AstroSpectroSB1</td><td>12.14</td><td>2001</td><td>—</td></tr>
+<tr><td>5535060526299103360</td><td>2.29</td><td>2.43–2.69</td><td>1.12</td><td>498.8</td><td>0.38</td><td>133.7</td><td>AstroSpectroSB1</td><td>7.56</td><td>584</td><td>—</td></tr>
+<tr><td>2007454623096222464</td><td>2.31</td><td>2.43–2.62</td><td>1.09</td><td>490.2</td><td>0.03</td><td>56.3</td><td>AstroSpectroSB1</td><td>12.52</td><td>2584</td><td>—</td></tr>
+<tr><td>559037787971715456</td><td>2.27</td><td>2.42–2.64</td><td>1.12</td><td>2618.8</td><td>0.25</td><td>49.3</td><td>AstroSpectroSB1</td><td>10.51</td><td>900</td><td>—</td></tr>
+<tr class="t1"><td>5346401373417049856</td><td>1.06</td><td>2.37–2.77</td><td>2.42</td><td>326.1</td><td>0.17</td><td>71.6</td><td>AstroSpectroSB1</td><td>7.98</td><td>1208</td><td>HD  99604(SB*)</td></tr>
+<tr><td>2060900513246887424</td><td>2.33</td><td>2.35–2.7</td><td>1.08</td><td>134.3</td><td>0.05</td><td>25.1</td><td>Orbital</td><td>13.02</td><td>2639</td><td>—</td></tr>
+<tr class="t1"><td>4053415380338584704</td><td>1.44</td><td>2.35–3.35</td><td>1.95</td><td>1227.7</td><td>0.03</td><td>46.3</td><td>Orbital</td><td>13.89</td><td>3651</td><td>NONE</td></tr>
+<tr class="t1"><td>5645867899401140224</td><td>1.53</td><td>2.35–2.48</td><td>1.58</td><td>1419.4</td><td>0.07</td><td>365.6</td><td>AstroSpectroSB1</td><td>9.58</td><td>604</td><td>CD-27  5860(SB*)</td></tr>
+<tr><td>5967248929089996928</td><td>2.58</td><td>2.33–3.16</td><td>1.06</td><td>815.5</td><td>0.49</td><td>20.9</td><td>AstroSpectroSB1</td><td>13.55</td><td>4265</td><td>—</td></tr>
+<tr class="t1"><td>5369309453349923456</td><td>1.48</td><td>2.31–2.88</td><td>1.77</td><td>2287.7</td><td>0.12</td><td>44.0</td><td>AstroSpectroSB1</td><td>12.65</td><td>2779</td><td>NONE</td></tr>
+<tr><td>425754408638966656</td><td>2.01</td><td>2.3–2.73</td><td>1.25</td><td>407.7</td><td>0.35</td><td>35.3</td><td>AstroSpectroSB1</td><td>13.41</td><td>3586</td><td>—</td></tr>
+<tr><td>5531433581044795776</td><td>2.02</td><td>2.3–2.48</td><td>1.18</td><td>1626.3</td><td>0.32</td><td>113.2</td><td>AstroSpectroSB1</td><td>11.42</td><td>1628</td><td>—</td></tr>
+<tr class="t1"><td>2066093953320470784</td><td>1.72</td><td>2.3–2.75</td><td>1.46</td><td>2755.8</td><td>0.42</td><td>45.2</td><td>AstroSpectroSB1</td><td>10.95</td><td>854</td><td>TYC 3170-455-1(EB*)</td></tr>
+<tr><td>5612106531573025920</td><td>2.28</td><td>2.3–2.65</td><td>1.08</td><td>1042.7</td><td>0.27</td><td>98.3</td><td>Orbital</td><td>12.88</td><td>3257</td><td>—</td></tr>
+<tr class="t1"><td>5881004886319797248</td><td>1.77</td><td>2.25–2.5</td><td>1.34</td><td>1789.9</td><td>0.27</td><td>113.5</td><td>AstroSpectroSB1</td><td>10.31</td><td>1521</td><td>NONE</td></tr>
+<tr><td>210430307760009216</td><td>2.66</td><td>2.25–3.97</td><td>1.11</td><td>105.4</td><td>0.01</td><td>22.9</td><td>AstroSpectroSB1</td><td>11.08</td><td>1802</td><td>—</td></tr>
+<tr class="t1"><td>372518765738404736</td><td>1.61</td><td>2.23–2.35</td><td>1.43</td><td>1612.5</td><td>0.47</td><td>129.3</td><td>AstroSpectroSB1</td><td>10.11</td><td>906</td><td>TYC 2821-1706-1(*)</td></tr>
+<tr><td>195401259418178176</td><td>2.27</td><td>2.22–3.03</td><td>1.15</td><td>1938.9</td><td>0.34</td><td>33.5</td><td>AstroSpectroSB1</td><td>11.98</td><td>3201</td><td>—</td></tr>
+<tr class="t1"><td>436829754902240256</td><td>1.13</td><td>2.22–2.94</td><td>2.28</td><td>1434.6</td><td>0.55</td><td>43.7</td><td>AstroSpectroSB1</td><td>12.31</td><td>5522</td><td>2MASS J03142898+5055085(AB?)</td></tr>
+<tr class="t1"><td>2008799192675808640</td><td>1.65</td><td>2.2–2.62</td><td>1.46</td><td>1281.3</td><td>0.62</td><td>99.9</td><td>AstroSpectroSB1</td><td>10.53</td><td>2459</td><td>TYC 4002-2379-1(*)</td></tr>
+<tr class="t1"><td>2058302676501183360</td><td>1.95</td><td>2.2–2.36</td><td>1.17</td><td>259.9</td><td>0.45</td><td>68.2</td><td>AstroSpectroSB1</td><td>11.73</td><td>1384</td><td>TYC 2679-2656-1(SB*)</td></tr>
+<tr class="t1"><td>3071653034054312064</td><td>1.68</td><td>2.2–2.6</td><td>1.42</td><td>1288.1</td><td>0.03</td><td>109.8</td><td>AstroSpectroSB1</td><td>11.53</td><td>1897</td><td>TYC 4867-987-1(*)</td></tr>
+<tr><td>3137643007535364992</td><td>2.11</td><td>2.19–2.42</td><td>1.09</td><td>684.3</td><td>0.43</td><td>43.0</td><td>AstroSpectroSB1</td><td>11.41</td><td>1707</td><td>—</td></tr>
+<tr><td>5597884279947922816</td><td>2.15</td><td>2.19–2.56</td><td>1.1</td><td>779.8</td><td>0.04</td><td>95.2</td><td>Orbital</td><td>11.99</td><td>2130</td><td>—</td></tr>
+<tr class="t1"><td>6648697438221047680</td><td>1.37</td><td>2.18–2.43</td><td>1.69</td><td>2259.3</td><td>0.21</td><td>32.2</td><td>AstroSpectroSB1</td><td>12.13</td><td>949</td><td>NONE</td></tr>
+<tr class="t1"><td>4299153377290229248</td><td>1.4</td><td>2.18–2.52</td><td>1.67</td><td>1961.6</td><td>0.23</td><td>20.4</td><td>Orbital</td><td>13.34</td><td>2994</td><td>—</td></tr>
+<tr class="t1"><td>2062567128039817088</td><td>1.6</td><td>2.18–2.61</td><td>1.5</td><td>1686.9</td><td>0.47</td><td>68.2</td><td>AstroSpectroSB1</td><td>12.48</td><td>2319</td><td>—</td></tr>
+<tr><td>1978322036037633152</td><td>2.28</td><td>2.18–2.74</td><td>1.08</td><td>1617.8</td><td>0.59</td><td>58.3</td><td>AstroSpectroSB1</td><td>9.68</td><td>2672</td><td>—</td></tr>
+<tr><td>5252977034324502784</td><td>2.48</td><td>2.17–3.19</td><td>1.07</td><td>1763.9</td><td>0.14</td><td>44.3</td><td>Orbital</td><td>12.22</td><td>3623</td><td>—</td></tr>
+<tr class="t1"><td>5861356166869682816</td><td>1.38</td><td>2.17–2.63</td><td>1.73</td><td>3998.3</td><td>0.85</td><td>40.5</td><td>AstroSpectroSB1</td><td>7.87</td><td>554</td><td>—</td></tr>
+<tr><td>419329378084075520</td><td>2.06</td><td>2.17–2.53</td><td>1.14</td><td>407.2</td><td>0.24</td><td>52.6</td><td>Orbital</td><td>12.56</td><td>1188</td><td>—</td></tr>
+<tr><td>2084247641915567872</td><td>2.18</td><td>2.16–2.72</td><td>1.12</td><td>670.5</td><td>0.21</td><td>69.0</td><td>AstroSpectroSB1</td><td>12.41</td><td>3144</td><td>—</td></tr>
+<tr class="t1"><td>4037418761901997952</td><td>1.78</td><td>2.16–2.61</td><td>1.35</td><td>513.0</td><td>0.52</td><td>67.0</td><td>AstroSpectroSB1</td><td>9.72</td><td>1233</td><td>—</td></tr>
+<tr class="t1"><td>4315548096451980288</td><td>1.75</td><td>2.15–2.46</td><td>1.32</td><td>974.2</td><td>0.34</td><td>56.3</td><td>Orbital</td><td>11.03</td><td>1746</td><td>—</td></tr>
+<tr class="t1"><td>275157668236940928</td><td>1.66</td><td>2.15–2.5</td><td>1.4</td><td>2095.3</td><td>0.2</td><td>32.4</td><td>AstroSpectroSB1</td><td>12.7</td><td>1664</td><td>—</td></tr>
+<tr class="t1"><td>5930527469800412160</td><td>1.44</td><td>2.14–2.44</td><td>1.59</td><td>1933.2</td><td>0.08</td><td>42.0</td><td>AstroSpectroSB1</td><td>12.4</td><td>2942</td><td>—</td></tr>
+<tr class="t1"><td>1871443351107023104</td><td>1.62</td><td>2.14–2.72</td><td>1.5</td><td>2383.2</td><td>0.5</td><td>25.5</td><td>Orbital</td><td>12.51</td><td>4103</td><td>—</td></tr>
+<tr><td>5871231258745095808</td><td>2.09</td><td>2.13–2.42</td><td>1.09</td><td>1837.4</td><td>0.46</td><td>33.5</td><td>Orbital</td><td>12.74</td><td>1571</td><td>—</td></tr>
+<tr class="t1"><td>2173702572226785792</td><td>1.69</td><td>2.13–2.4</td><td>1.34</td><td>1949.1</td><td>0.28</td><td>92.7</td><td>AstroSpectroSB1</td><td>11.77</td><td>1379</td><td>—</td></tr>
+<tr class="t1"><td>5221921779370136192</td><td>1.78</td><td>2.13–2.62</td><td>1.32</td><td>785.3</td><td>0.2</td><td>21.8</td><td>Orbital</td><td>14.41</td><td>3229</td><td>—</td></tr>
+<tr class="t1"><td>4118061956768720640</td><td>1.98</td><td>2.12–2.52</td><td>1.18</td><td>1382.9</td><td>0.35</td><td>123.9</td><td>AstroSpectroSB1</td><td>12.54</td><td>1708</td><td>—</td></tr>
+<tr class="t1"><td>5864794958163896960</td><td>0.79</td><td>2.11–2.62</td><td>2.94</td><td>231.5</td><td>0.11</td><td>23.9</td><td>Orbital</td><td>12.68</td><td>4172</td><td>—</td></tr>
+<tr class="t1"><td>4519469364057123328</td><td>1.15</td><td>2.11–2.6</td><td>1.99</td><td>1433.3</td><td>0.32</td><td>344.7</td><td>AstroSpectroSB1</td><td>9.48</td><td>646</td><td>—</td></tr>
+<tr class="t1"><td>5934672358137680000</td><td>1.14</td><td>2.1–2.5</td><td>2.02</td><td>1553.5</td><td>0.49</td><td>148.5</td><td>AstroSpectroSB1</td><td>9.89</td><td>1371</td><td>—</td></tr>
+<tr><td>4312158606986263040</td><td>2.06</td><td>2.1–2.42</td><td>1.1</td><td>549.5</td><td>0.03</td><td>88.4</td><td>AstroSpectroSB1</td><td>12.1</td><td>1712</td><td>—</td></tr>
+<tr><td>1978157452882825984</td><td>2.01</td><td>2.1–2.29</td><td>1.09</td><td>1106.4</td><td>0.07</td><td>205.8</td><td>AstroSpectroSB1</td><td>9.74</td><td>696</td><td>—</td></tr>
+<tr><td>273865192310560896</td><td>2.01</td><td>2.09–2.28</td><td>1.09</td><td>1643.3</td><td>0.35</td><td>80.2</td><td>AstroSpectroSB1</td><td>11.45</td><td>807</td><td>—</td></tr>
+<tr><td>4171322403097263744</td><td>2.16</td><td>2.09–2.53</td><td>1.06</td><td>844.3</td><td>0.15</td><td>44.9</td><td>AstroSpectroSB1</td><td>13.25</td><td>2342</td><td>—</td></tr>
+<tr class="t1"><td>5682227374533436672</td><td>1.98</td><td>2.09–2.34</td><td>1.12</td><td>1764.9</td><td>0.13</td><td>79.5</td><td>Orbital</td><td>11.31</td><td>1755</td><td>—</td></tr>
+<tr class="t1"><td>5825839604802711296</td><td>1.37</td><td>2.09–2.37</td><td>1.62</td><td>855.6</td><td>0.26</td><td>73.6</td><td>AstroSpectroSB1</td><td>12.3</td><td>3639</td><td>—</td></tr>
+<tr class="t1"><td>5236714260914792576</td><td>1.59</td><td>2.09–2.44</td><td>1.42</td><td>1781.9</td><td>0.32</td><td>95.9</td><td>AstroSpectroSB1</td><td>11.89</td><td>2493</td><td>—</td></tr>
+<tr class="t1"><td>2932639133263932928</td><td>1.9</td><td>2.08–2.27</td><td>1.14</td><td>1648.4</td><td>0.51</td><td>108.9</td><td>AstroSpectroSB1</td><td>11.06</td><td>1201</td><td>—</td></tr>
+<tr><td>4069081222008380800</td><td>2.01</td><td>2.07–2.27</td><td>1.08</td><td>1147.7</td><td>0.25</td><td>170.3</td><td>Orbital</td><td>10.21</td><td>625</td><td>—</td></tr>
+<tr class="t1"><td>119959433009694848</td><td>1.51</td><td>2.07–2.26</td><td>1.43</td><td>119.9</td><td>0.2</td><td>41.4</td><td>AstroSpectroSB1</td><td>10.28</td><td>752</td><td>—</td></tr>
+<tr class="t1"><td>5601393577468667520</td><td>1.63</td><td>2.06–2.38</td><td>1.36</td><td>2196.7</td><td>0.43</td><td>33.5</td><td>AstroSpectroSB1</td><td>12.63</td><td>4555</td><td>—</td></tr>
+<tr><td>5950919630929436160</td><td>2.07</td><td>2.06–2.6</td><td>1.12</td><td>760.5</td><td>0.18</td><td>53.3</td><td>AstroSpectroSB1</td><td>13.07</td><td>3162</td><td>—</td></tr>
+<tr class="t1"><td>1856565210746081152</td><td>0.98</td><td>2.06–2.48</td><td>2.32</td><td>340.4</td><td>0.32</td><td>73.2</td><td>AstroSpectroSB1</td><td>9.25</td><td>1406</td><td>—</td></tr>
+<tr class="t1"><td>5416364152972856960</td><td>1.26</td><td>2.05–2.28</td><td>1.72</td><td>1060.4</td><td>0.35</td><td>216.1</td><td>AstroSpectroSB1</td><td>9.61</td><td>1205</td><td>—</td></tr>
+<tr class="t1"><td>3435511354723993088</td><td>1.54</td><td>2.05–2.3</td><td>1.42</td><td>1038.7</td><td>0.29</td><td>71.1</td><td>AstroSpectroSB1</td><td>12.52</td><td>2266</td><td>—</td></tr>
+<tr class="t1"><td>1968334862676928640</td><td>1.62</td><td>2.05–2.4</td><td>1.37</td><td>386.3</td><td>0.61</td><td>76.8</td><td>AstroSpectroSB1</td><td>10.69</td><td>1418</td><td>—</td></tr>
+<tr class="t1"><td>403210297095722112</td><td>1.42</td><td>2.05–2.2</td><td>1.5</td><td>1873.6</td><td>0.22</td><td>109.0</td><td>AstroSpectroSB1</td><td>9.62</td><td>538</td><td>—</td></tr>
+<tr class="t1"><td>5770513966358576256</td><td>1.56</td><td>2.04–2.36</td><td>1.42</td><td>4199.7</td><td>0.32</td><td>30.0</td><td>AstroSpectroSB1</td><td>9.81</td><td>585</td><td>—</td></tr>
+<tr class="t1"><td>2060937621765951616</td><td>1.23</td><td>2.04–2.49</td><td>1.86</td><td>3282.5</td><td>0.1</td><td>21.9</td><td>AstroSpectroSB1</td><td>10.75</td><td>1285</td><td>—</td></tr>
+<tr class="t1"><td>1825574547828250240</td><td>1.17</td><td>2.04–2.53</td><td>1.95</td><td>404.6</td><td>0.37</td><td>31.5</td><td>AstroSpectroSB1</td><td>13.24</td><td>2876</td><td>—</td></tr>
+<tr class="t1"><td>5588248714102218496</td><td>0.83</td><td>2.04–2.39</td><td>2.67</td><td>231.0</td><td>0.01</td><td>32.9</td><td>AstroSpectroSB1</td><td>10.46</td><td>2761</td><td>—</td></tr>
+<tr class="t1"><td>4155593481284064640</td><td>1.3</td><td>2.03–2.43</td><td>1.72</td><td>1251.2</td><td>0.28</td><td>65.6</td><td>AstroSpectroSB1</td><td>11.03</td><td>2679</td><td>—</td></tr>
+<tr class="t1"><td>5972806921704829184</td><td>1.84</td><td>2.02–2.16</td><td>1.14</td><td>1984.4</td><td>0.24</td><td>36.0</td><td>Orbital</td><td>12.54</td><td>1174</td><td>—</td></tr>
+<tr class="t1"><td>6052895245589647104</td><td>1.59</td><td>2.02–2.43</td><td>1.4</td><td>1761.9</td><td>0.41</td><td>36.6</td><td>Orbital</td><td>12.63</td><td>2378</td><td>—</td></tr>
+<tr class="t1"><td>6463034802401431168</td><td>1.5</td><td>2.02–2.33</td><td>1.46</td><td>2007.1</td><td>0.15</td><td>54.6</td><td>AstroSpectroSB1</td><td>11.04</td><td>1532</td><td>—</td></tr>
+<tr class="t1"><td>4519437581297542016</td><td>1.41</td><td>2.02–2.42</td><td>1.58</td><td>1069.6</td><td>0.21</td><td>148.9</td><td>AstroSpectroSB1</td><td>12.65</td><td>1979</td><td>—</td></tr>
+<tr class="t1"><td>5468674518174169984</td><td>1.4</td><td>2.02–2.27</td><td>1.53</td><td>1113.4</td><td>0.02</td><td>81.7</td><td>Orbital</td><td>12.53</td><td>2437</td><td>—</td></tr>
+<tr class="t1"><td>1843241878589117696</td><td>1.35</td><td>2.02–2.45</td><td>1.68</td><td>395.4</td><td>0.16</td><td>39.8</td><td>AstroSpectroSB1</td><td>11.06</td><td>2192</td><td>—</td></tr>
+<tr class="t1"><td>5253746078319030400</td><td>1.94</td><td>2.0–2.4</td><td>1.14</td><td>1807.4</td><td>0.48</td><td>67.5</td><td>AstroSpectroSB1</td><td>13.0</td><td>3173</td><td>—</td></tr>
+</table></div>
+<p class="note">生成脚本 src/render_nss_gallery.py · 数据 data/scans/nss_dark_candidates_enriched.json · astro-explorer 仓库</p>
+</body></html>
