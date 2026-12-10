@@ -34,7 +34,7 @@ def check_skydex(sid: int, skydex_dir: Path | None) -> str:
 
 def check_simbad(ra: float, dec: float, radius_arcsec: float = 15.0) -> str:
     q = (
-        f"SELECT TOP 3 main_id, otype, otypes, "
+        f"SELECT TOP 3 main_id, otype, "
         f"DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', {ra}, {dec}))*3600 AS d "
         f"FROM basic WHERE CONTAINS(POINT('ICRS', ra, dec), "
         f"CIRCLE('ICRS', {ra}, {dec}, {radius_arcsec/3600.0})) = 1 ORDER BY d ASC"
