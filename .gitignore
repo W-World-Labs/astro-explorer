@@ -6,3 +6,7 @@ ep_file_index.txt
 venv/
 .DS_Store
 *.tmp
+data/scans/scan_state.json
+data/scans/scanner.log
+data/scans/scan_failures.json
+data/scans/ep/
