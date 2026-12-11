@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.cache/
+ep_file_index.txt
+.venv/
+venv/
+.DS_Store
+*.tmp
+data/scans/scan_state.json
+data/scans/scanner.log
+data/scans/scan_failures.json
+data/scans/ep/
+data/scans/epoch_vetting.log
+data/neowise_tiles/
+data/neowise_cache/

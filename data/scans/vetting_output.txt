@@ -1,0 +1,421 @@
+multi-band survivors: 61 of 106 -> /home/ubuntu/repos/astro-explorer/data/scans/dipper_scan_multiband.csv
+
+-- fetching astrometry --
+batch 0: ok (59 rows)
+saved 59 rows -> /home/ubuntu/repos/astro-explorer/data/scans/dipper_scan_astrometry.csv
+
+-- catalog novelty vetting --
+WARNING: skipping 2 candidates with no astrometry match: 5333304712495627904, 5891820782200080256
+
+=== Gaia DR4 5941093780863141504 (RA=248.59069, Dec=-48.82229, G=16.63, dip_G=3.95 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J16342175-4849204","AB?",0.07420373182544242; "HIGALBM G335.8986-00.7598","smm",0.42586974087772766
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: J163421.76-484920.3	 8.566	 7.683	 5.476	 3.420
+
+=== Gaia DR4 3430894715854161408 (RA=89.23841, Dec=27.76446, G=16.53, dip_G=3.37 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : AISV-ID J89.2383+27.764       	UXOR                          	                   	 16.500	 20.100
+  ZTF    : zg(612111200028712):n=104,med=18.29,dip=2.83,rise=0.93 | zr(612211200047454):n=161,med=17.44,dip=2.64,rise=0.90
+  AllWISE: J055657.20+274551.8	13.496	12.998	10.605	 8.432
+
+=== Gaia DR4 6847340813826419200 (RA=304.72853, Dec=-26.14643, G=16.32, dip_G=3.36 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zr(1279210200002935):n=7,med=18.33,dip=0.28,rise=0.64
+  AllWISE: J201854.84-260847.1	14.188	14.233	12.205	 8.861
+
+=== Gaia DR4 2920433832635823744 (RA=100.31765, Dec=-25.54079, G=17.32, dip_G=2.93 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 2920433832635823744","CV?",0.07568478972098668
+  VSX    : Gaia19dkw                     	NL/VY                         	                   	 17.200	 18.500
+  ZTF    : zg(258105300004880):n=183,med=17.18,dip=2.28,rise=0.32 | zr(258205300007043):n=354,med=17.38,dip=2.15,rise=0.43
+  AllWISE: J064116.17-253227.1	16.431	16.313	11.972	 8.774
+
+=== Gaia DR4 5619190861096599296 (RA=113.16713, Dec=-21.98414, G=17.98, dip_G=2.68 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(260114400017707):n=156,med=18.89,dip=0.95,rise=0.29 | zr(260214400030776):n=836,med=17.93,dip=0.71,rise=0.15 | zr(1302207400015610):n=17,med=17.93,dip=0.17,rise=0.05
+  AllWISE: J073240.07-215901.8	14.844	14.777	11.626	 9.001
+
+=== Gaia DR4 2061184560884198784 (RA=305.58393, Dec=38.66880, G=17.44, dip_G=2.66 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(1728110200014053):n=55,med=18.97,dip=0.55,rise=0.17 | zr(1728210200003453):n=66,med=17.42,dip=3.66,rise=0.08
+  AllWISE: J202220.17+384007.8	13.710	14.316	10.806	 8.447
+
+=== Gaia DR4 4657597299012094848 (RA=85.44538, Dec=-69.67954, G=16.89, dip_G=2.48 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J05414687-6940462","LP*",0.15248986546715432; "OGLE LMC-LPV-80121","LP*",9.788613234643373; "OGLE LMC-RRLYR-21699","RR*",10.76449019682316
+  VSX    : Gaia DR3 4657591419165291008  	RRAB                          	     0.642630000000	 19.030	 19.450
+  ZTF    : 0 objects
+  AllWISE: J054146.90-694046.3	11.856	10.974	 8.392	 6.478
+
+=== Gaia DR4 3032946720071655424 (RA=109.20325, Dec=-13.30044, G=17.86, dip_G=2.45 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "GES J07164878-1318016","*",0.0179653587477329
+  VSX    : NONE
+  ZTF    : zg(309114100000013):n=204,med=18.84,dip=0.27,rise=0.25 | zi(309314100000186):n=19,med=17.31,dip=0.04,rise=0.03 | zg(360103300015064):n=277,med=18.86,dip=0.30,rise=0.42 | zr(360203300022101):n=734,med=17.77,dip=0.60,rise=0.21 | zi(360303300028140):n=22,med=17.32,dip=0.05,rise=0.03 | zg(1352111400022188):n=14,med=18.84,dip=0.35,rise=0.16 | zr(1352211400028028):n=52,med=17.74,dip=0.17,rise=0.12
+  AllWISE: J071648.77-131801.7	14.839	14.662	11.991	 8.520
+
+=== Gaia DR4 5394927765039143552 (RA=164.28773, Dec=-37.39865, G=12.04, dip_G=2.45 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "V* UX Ant","RC*",0.03623720477504024
+  VSX    : UX Ant                        	RCB                           	                   	 11.850	 18.000
+  ZTF    : 0 objects
+  AllWISE: J105709.05-372355.1	 9.714	 8.423	 6.367	 5.702
+
+=== Gaia DR4 3045209156636885760 (RA=108.63864, Dec=-12.22425, G=17.69, dip_G=2.37 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J07143327-1213273","Y*O",0.05051635613552711
+  VSX    : Gaia21bcv                     	YSO:                          	                   	 17.600	 21.000
+  ZTF    : zg(360104100003486):n=157,med=19.71,dip=1.55,rise=0.56 | zr(360204100007368):n=704,med=17.83,dip=3.13,rise=0.20 | zi(360304100011722):n=13,med=17.49,dip=0.65,rise=0.22 | zg(1352111100010042):n=9,med=19.75,dip=0.79,rise=0.21 | zr(1352211100028117):n=48,med=18.57,dip=1.42,rise=0.94
+  AllWISE: J071433.27-121327.4	13.096	13.054	12.117	 9.172
+
+=== Gaia DR4 5852271417623945728 (RA=207.65731, Dec=-64.61462, G=16.15, dip_G=2.26 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : GDS_J1350377-643652           	VAR                           	                   	 16.220	  1.750
+  ZTF    : 0 objects
+  AllWISE: J135037.72-643652.4	12.686	12.722	11.829	 9.276
+
+=== Gaia DR4 2175786215472617088 (RA=318.61137, Dec=53.88568, G=13.71, dip_G=2.22 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "ATO J318.6113+53.8856","EB*",0.021129926328597438
+  VSX    : WISE J211426.7+535308         	EA                            	     8.570403500000	 10.086	  0.323
+  ZTF    : zi(801305100109123):n=25,med=12.90,dip=1.29,rise=0.12 | zi(802308200051708):n=31,med=12.90,dip=1.27,rise=0.11 | zg(1805116400005049):n=67,med=14.94,dip=0.45,rise=0.06 | zr(1805216400012198):n=98,med=13.63,dip=1.78,rise=0.09 | zi(1805316400016276):n=33,med=12.90,dip=1.60,rise=0.07
+  AllWISE: J211426.73+535308.4	10.099	10.010	 9.697	 8.568
+
+=== Gaia DR4 2172315843236829312 (RA=320.12598, Dec=51.87192, G=17.25, dip_G=2.14 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "ZTF J212030.22+515218.9","RS*",0.11172503555912798
+  VSX    : ZTF J212030.22+515218.9       	RS                            	     1.568814900000	 17.282	  0.124
+  ZTF    : zg(802104400003714):n=709,med=19.11,dip=0.39,rise=0.48 | zr(802204400006230):n=1076,med=17.28,dip=0.15,rise=0.12 | zi(802304400057344):n=43,med=16.35,dip=0.07,rise=0.07 | zg(1805111300007621):n=64,med=19.05,dip=0.21,rise=0.21 | zr(1805211300017749):n=91,med=17.26,dip=0.13,rise=0.11
+  AllWISE: J212030.24+515218.9	12.277	11.848	 9.829	 5.558
+
+=== Gaia DR4 2062054034070717824 (RA=302.41061, Dec=39.65224, G=18.45, dip_G=2.14 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(729107200072933):n=802,med=19.34,dip=1.19,rise=0.47 | zr(729207200074727):n=1045,med=18.43,dip=1.03,rise=0.52 | zi(729307200085690):n=105,med=18.08,dip=0.17,rise=0.21 | zg(1728116400066015):n=55,med=19.28,dip=0.26,rise=0.22 | zr(1728216400053720):n=62,med=18.38,dip=0.25,rise=0.16 | zi(1728316400058751):n=23,med=18.13,dip=0.52,rise=0.30
+  AllWISE: NONE
+
+=== Gaia DR4 4239741678796540800 (RA=295.87762, Dec=0.95976, G=17.87, dip_G=2.04 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 4239741678796540800","CV?",0.01568625136333499
+  VSX    : Gaia19buj                     	NL/VY                         	                   	 17.800	 19.600
+  ZTF    : zg(438116100004753):n=420,med=17.84,dip=2.50,rise=0.38 | zr(438216100006806):n=924,med=17.82,dip=2.66,rise=0.43 | zg(489102300032653):n=441,med=17.85,dip=3.45,rise=0.34 | zr(489202300047823):n=1020,med=17.82,dip=2.84,rise=0.41
+  AllWISE: NONE
+
+=== Gaia DR4 4049687623605737344 (RA=273.45972, Dec=-29.89610, G=17.05, dip_G=2.01 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "OGLE BLG-ECL-371809","EB*",0.07454039785813087
+  VSX    : OGLE-BLG-ECL-371809           	E                             	     2.922681000000	 16.214	  1.727
+  ZTF    : zg(234111200168416):n=21,med=17.30,dip=0.34,rise=0.14
+  AllWISE: NONE
+
+=== Gaia DR4 2207680603953013632 (RA=345.31416, Dec=63.22123, G=18.15, dip_G=2.00 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 2207680603953013632","Em*",0.04096147117975314
+  VSX    : Gaia DR3 2207680603953013632  	YSO                           	                   	 17.950	 18.190
+  ZTF    : zr(831209200042744):n=47,med=20.83,dip=1.17,rise=2.12 | zi(831309200074605):n=25,med=20.79,dip=0.36,rise=1.42 | zr(832212200038533):n=33,med=20.78,dip=1.10,rise=2.15 | zi(832312200084246):n=23,med=20.72,dip=0.53,rise=1.47 | zr(1861201100059489):n=1,med=20.93,dip=0.00,rise=0.00
+  AllWISE: J230115.40+631316.3	13.311	13.263	11.889	 7.827
+
+=== Gaia DR4 4251817133979202048 (RA=280.44357, Dec=-7.92970, G=17.29, dip_G=1.99 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zr(1429206400173826):n=6,med=17.53,dip=0.09,rise=0.13
+  AllWISE: J184146.36-075550.1	11.008	11.109	10.162	 7.926
+
+=== Gaia DR4 2171096317353221888 (RA=320.66751, Dec=49.59419, G=17.38, dip_G=1.97 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : Gusev 4                       	EA                            	    43.102000000000	 17.300	 21.000
+  ZTF    : zg(1805107300036193):n=47,med=18.46,dip=2.10,rise=0.11 | zr(1805207300040921):n=86,med=17.32,dip=3.69,rise=0.08
+  AllWISE: J212240.26+493539.8	14.012	13.663	10.645	 8.895
+
+=== Gaia DR4 6066500366279445504 (RA=198.51092, Dec=-56.28150, G=16.46, dip_G=1.96 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 6066500366279445504","*",0.0999058535217732
+  VSX    : Gaia DR3 6066500366279445504  	ROT                           	     2.908280000000	 16.320	 17.480
+  ZTF    : 0 objects
+  AllWISE: J131402.60-561653.5	13.320	13.401	11.943	 8.919
+
+=== Gaia DR4 4091104817869866752 (RA=276.35985, Dec=-21.18449, G=17.95, dip_G=1.91 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 4091104817869866752","EB*",0.1171686533278285
+  VSX    : Gaia DR3 4091104817869866752  	E                             	     4.497470000000	 17.850	 19.300
+  ZTF    : zi(282313100045132):n=9,med=17.28,dip=0.19,rise=0.10 | zg(283116200069871):n=174,med=18.88,dip=1.74,rise=0.26 | zr(283216200047874):n=512,med=17.81,dip=2.15,rise=0.15
+  AllWISE: NONE
+
+=== Gaia DR4 5333584916132116224 (RA=174.17847, Dec=-63.43625, G=14.53, dip_G=1.86 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J11364285-6326105","EB*",0.10913566450758322
+  VSX    : GDS_J1136428-632610           	VAR                           	                   	 14.470	  0.300
+  ZTF    : 0 objects
+  AllWISE: J113642.84-632610.5	10.515	10.000	 7.192	 4.927
+
+=== Gaia DR4 2031724044526120704 (RA=297.13491, Dec=29.08111, G=16.88, dip_G=1.85 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : Gaia19alg                     	UXOR:                         	                   	 16.900	 18.200
+  ZTF    : zg(639113100040758):n=646,med=19.18,dip=1.00,rise=1.12 | zr(639213100041136):n=857,med=18.13,dip=1.16,rise=1.40 | zi(639313100127727):n=32,med=18.20,dip=0.55,rise=0.58 | zg(640116200039291):n=668,med=19.17,dip=0.95,rise=1.11 | zr(640216200145052):n=751,med=18.34,dip=0.75,rise=1.64 | zi(640316200155537):n=45,med=18.24,dip=0.49,rise=0.66 | zg(1684108100031381):n=54,med=19.17,dip=0.31,rise=1.01 | zr(1684208100138706):n=26,med=18.25,dip=0.88,rise=1.45 | zi(1684308100118561):n=11,med=18.22,dip=0.53,rise=0.42
+  AllWISE: NONE
+
+=== Gaia DR4 272835293516732544 (RA=69.07036, Dec=52.84603, G=15.24, dip_G=1.81 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "ATO J069.0703+52.8460","EB*",0.005678793835676664
+  VSX    : WISE J043616.8+525045         	EA                            	     1.938000000000	 15.176	  0.773
+  ZTF    : zi(779303200033486):n=51,med=14.60,dip=0.79,rise=0.05 | zg(1781112100004501):n=68,med=16.16,dip=1.14,rise=0.05 | zr(1781212100007413):n=100,med=15.13,dip=0.90,rise=0.07 | zg(779103200001135):n=475,med=16.21,dip=1.25,rise=0.09 | zr(779203200023455):n=864,med=15.15,dip=1.10,rise=0.10
+  AllWISE: J043616.88+525045.7	12.246	12.212	11.970	 9.074
+
+=== Gaia DR4 2018477575076545408 (RA=293.18844, Dec=21.69719, G=16.37, dip_G=1.81 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : STSP J193245.23+214150.0      	EA                            	     3.786900000000	 16.250	 17.450
+  ZTF    : zg(591116400001872):n=630,med=18.09,dip=1.55,rise=0.30 | zr(591216400004369):n=1012,med=16.29,dip=1.15,rise=0.15 | zi(591316400004690):n=37,med=15.22,dip=0.98,rise=0.09 | zg(1636107200015939):n=53,med=18.08,dip=1.44,rise=0.12 | zr(1636207200042419):n=65,med=16.23,dip=1.09,rise=0.09
+  AllWISE: J193245.25+214150.0	11.696	11.716	11.781	 8.448
+
+=== Gaia DR4 6035116387398030592 (RA=241.43344, Dec=-34.63316, G=12.66, dip_G=1.73 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "UCAC4 277-083970","Y*?",0.3690137811773849
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: J160544.03-343759.2	10.337	 9.618	 7.933	 7.280
+
+=== Gaia DR4 4043739373272770176 (RA=270.36346, Dec=-31.80663, G=16.69, dip_G=1.70 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "OGLE BLG-ECL-254373","EB*",0.03441971968433379
+  VSX    : OGLE-BLG-ECL-254373           	E                             	     5.854334000000	 15.552	  1.459
+  ZTF    : 0 objects
+  AllWISE: NONE
+
+=== Gaia DR4 4095620241563613440 (RA=273.38965, Dec=-18.58698, G=16.22, dip_G=1.65 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : AISV-ID J273.390-18.587       	EA                            	     8.429700000000	 16.950	 19.300
+  ZTF    : zg(332105400022530):n=138,med=20.31,dip=0.62,rise=0.72 | zr(332205400027071):n=373,med=16.99,dip=2.52,rise=0.09 | zi(332305400032236):n=52,med=15.31,dip=0.87,rise=0.07 | zg(333108300029274):n=176,med=20.33,dip=0.44,rise=0.38 | zr(333208300036662):n=667,med=16.99,dip=2.43,rise=0.12 | zi(333308300036663):n=61,med=15.35,dip=1.99,rise=0.10 | zr(1324213300046992):n=2,med=17.02,dip=0.01,rise=0.01
+  AllWISE: NONE
+
+=== Gaia DR4 5941477609180862720 (RA=245.74208, Dec=-48.64605, G=15.37, dip_G=1.64 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "HD 330645","*",9.98144568509304
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: NONE
+
+=== Gaia DR4 2832558522582405888 (RA=344.83288, Dec=20.61094, G=18.28, dip_G=1.63 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "SDSS J225919.88+203639.4","QSO",0.0032938148451658426
+  VSX    : NONE
+  ZTF    : zi(598312100023842):n=40,med=18.49,dip=0.28,rise=0.18
+  AllWISE: J225919.88+203639.4	14.454	13.474	11.003	 8.320
+
+=== Gaia DR4 476294968136012800 (RA=62.64541, Dec=62.53789, G=18.24, dip_G=1.62 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(810110400013482):n=281,med=20.56,dip=0.76,rise=0.72 | zr(810210400013024):n=583,med=18.45,dip=1.90,rise=0.29 | zg(1843104300002947):n=27,med=20.61,dip=0.47,rise=0.50 | zr(1843204300003978):n=81,med=18.47,dip=0.26,rise=0.13
+  AllWISE: J041034.90+623216.4	13.462	12.757	11.001	 8.493
+
+=== Gaia DR4 5978574169429906944 (RA=259.28698, Dec=-35.01948, G=17.54, dip_G=1.61 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J17170811-3501047","LP?",10.726555172339944
+  VSX    : Gaia DR3 5978574169435219456  	L                             	                   	 16.970	 17.250
+  ZTF    : 0 objects
+  AllWISE: J171708.69-350107.6	11.028	11.200	11.108	 8.288
+
+=== Gaia DR4 4116951076475923968 (RA=265.40147, Dec=-22.58894, G=17.47, dip_G=1.59 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "OGLE BLG-ECL-67422","EB*",0.07417999708475272
+  VSX    : OGLE-BLG-ECL-067422           	E                             	     4.351901000000	 16.219	  1.066
+  ZTF    : zg(281110200093881):n=181,med=18.36,dip=1.67,rise=0.15 | zr(281210200168425):n=298,med=17.33,dip=1.62,rise=0.13
+  AllWISE: NONE
+
+=== Gaia DR4 5532109643251794432 (RA=117.03656, Dec=-44.91743, G=13.21, dip_G=1.59 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : ASASSN-V J074808.78-445502.8  	VAR                           	                   	 13.610	 14.280
+  ZTF    : 0 objects
+  AllWISE: J074808.77-445502.7	 9.187	 8.706	 6.787	 5.391
+
+=== Gaia DR4 5960011325140780672 (RA=261.80333, Dec=-40.89710, G=17.51, dip_G=1.58 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: NONE
+
+=== Gaia DR4 4052361429858861440 (RA=274.84856, Dec=-27.20291, G=15.86, dip_G=1.57 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "OGLE BLG-ECL-408505","EB*",0.06504809165360699; "OGLE BLG-ECL-408455","EB*",11.806892511204142
+  VSX    : OGLE-BLG-ECL-408455           	EC                            	     0.291880000000	 18.298	  0.415; OGLE-BLG-ECL-408505           	E                             	     2.264106000000	 14.948	  1.401
+  ZTF    : zg(282101300006029):n=56,med=16.49,dip=1.58,rise=0.10 | zr(282201300007618):n=46,med=15.70,dip=1.47,rise=0.19
+  AllWISE: J181923.57-271210.9	13.159	13.854	12.052	 8.381
+
+=== Gaia DR4 5890763842262905344 (RA=216.69033, Dec=-59.71474, G=16.98, dip_G=1.54 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "SPICY 22614","Y*?",0.3226190944896287
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: J142645.76-594252.3	11.371	10.849	 9.524	 6.179
+
+=== Gaia DR4 5330253254143922048 (RA=135.24231, Dec=-46.39657, G=17.29, dip_G=1.54 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J09005816-4623477","LP*",0.12736149995444104
+  VSX    : Gaia DR3 5330253254143922048  	SR|M                          	   821.200000000000	 17.210	 18.800
+  ZTF    : 0 objects
+  AllWISE: J090058.08-462347.6	11.297	10.846	 9.497	 8.162
+
+=== Gaia DR4 3426393826349386880 (RA=92.06725, Dec=25.17882, G=16.54, dip_G=1.54 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 3426393826349386880","EB*",0.038464798326056406
+  VSX    : Gaia DR3 3426393826349386880  	E                             	     3.107310000000	 16.420	 17.970
+  ZTF    : zr(612206300000356):n=624,med=16.39,dip=1.48,rise=0.15 | zi(612306300000081):n=37,med=15.91,dip=0.87,rise=0.08 | zg(1608113300026183):n=63,med=17.19,dip=1.88,rise=0.06 | zr(1608213300008400):n=134,med=16.38,dip=1.29,rise=0.07
+  AllWISE: J060816.12+251044.1	13.396	13.288	12.168	 8.181
+
+=== Gaia DR4 4154825025727279360 (RA=279.07932, Dec=-10.56975, G=18.32, dip_G=1.53 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zr(384207200173231):n=872,med=18.68,dip=1.99,rise=0.36 | zi(384307200114748):n=4,med=17.40,dip=0.06,rise=0.04 | zg(1377116300045859):n=1,med=20.72,dip=0.00,rise=0.00 | zg(384107200026487):n=157,med=20.89,dip=0.68,rise=0.58 | zr(1377216300091277):n=10,med=18.65,dip=0.69,rise=0.09
+  AllWISE: J183618.85-103411.2	11.308	11.405	10.044	 8.141
+
+=== Gaia DR4 4065274712811030784 (RA=274.53770, Dec=-24.82590, G=17.65, dip_G=1.53 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "OGLE BLG-ECL-402127","EB*",0.21488023145268506
+  VSX    : OGLE-BLG-ECL-402127           	E                             	     5.203463000000	 16.653	  1.235
+  ZTF    : 0 objects
+  AllWISE: NONE
+
+=== Gaia DR4 6333524083679936512 (RA=223.19113, Dec=-7.19341, G=18.09, dip_G=1.53 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : Gaia18cbc                     	UG:                           	                   	 18.500	 22.000
+  ZTF    : 0 objects
+  AllWISE: NONE
+
+=== Gaia DR4 2082224918472315904 (RA=301.55177, Dec=45.35826, G=18.39, dip_G=1.50 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(767103100014398):n=657,med=18.93,dip=0.29,rise=0.30 | zr(767203100019828):n=1170,med=18.40,dip=0.37,rise=0.30 | zg(1767111200020786):n=65,med=18.89,dip=0.21,rise=0.25 | zr(1767211200057097):n=79,med=18.38,dip=0.15,rise=0.19
+  AllWISE: NONE
+
+=== Gaia DR4 183095520983731968 (RA=82.88869, Dec=35.48345, G=18.00, dip_G=1.48 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "ATO J082.8913+35.4833","Y*O",7.862960495819822; "2MASS J05313270+3529135","Y*O",14.969673896865332
+  VSX    : Gaia DR3 183095525280197888   	L                             	                   	 16.370	 17.770
+  ZTF    : zi(658313400044338):n=47,med=17.71,dip=0.62,rise=0.66 | zg(659116400014263):n=238,med=20.17,dip=1.25,rise=0.84 | zr(659216400021727):n=854,med=18.91,dip=0.86,rise=1.13 | zi(659316400026159):n=43,med=17.76,dip=0.61,rise=0.70 | zg(1701105400010567):n=34,med=20.09,dip=1.29,rise=0.67 | zr(1701205400032773):n=131,med=18.75,dip=0.64,rise=0.99
+  AllWISE: NONE
+
+=== Gaia DR4 3133789524221657472 (RA=98.91958, Dec=7.51346, G=17.80, dip_G=1.48 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : Gaia DR3 3133789524221657472  	YSO                           	                   	 17.690	 17.890
+  ZTF    : zg(460113200034929):n=262,med=19.86,dip=1.23,rise=0.70 | zr(460213200042674):n=514,med=18.36,dip=1.31,rise=0.41 | zi(460313200057406):n=34,med=17.08,dip=0.60,rise=0.23 | zg(1507106200021724):n=34,med=19.93,dip=0.80,rise=0.38 | zr(1507206200038811):n=87,med=18.45,dip=1.21,rise=0.36
+  AllWISE: J063540.72+073048.2	13.799	13.580	11.963	 8.360
+
+=== Gaia DR4 5999621334566158720 (RA=233.30797, Dec=-44.45058, G=17.33, dip_G=1.47 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: J153313.92-442702.2	13.138	12.362	11.297	 8.971
+
+=== Gaia DR4 5325741412481845376 (RA=138.42979, Dec=-49.66528, G=17.05, dip_G=1.47 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J09134315-4939550","Y*?",0.11212446135421725
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: J091343.14-493955.1	11.259	10.827	 8.037	 5.141
+
+=== Gaia DR4 1822906750330588032 (RA=299.10638, Dec=18.62839, G=17.48, dip_G=1.47 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 1822906750330588032","EB*",0.06738971516695269
+  VSX    : ZTF18abqbmim                  	EA                            	                   	 18.340	 21.100
+  ZTF    : zg(591105100011775):n=546,med=18.38,dip=2.92,rise=0.37 | zr(591205100012448):n=989,med=17.40,dip=3.59,rise=0.11 | zi(591305100011389):n=37,med=17.05,dip=1.43,rise=0.08 | zg(1587114100025634):n=43,med=18.39,dip=2.80,rise=0.19 | zr(1587214100026282):n=81,med=17.43,dip=3.30,rise=0.07 | zi(1587314100025871):n=9,med=17.03,dip=1.73,rise=0.03
+  AllWISE: NONE
+
+=== Gaia DR4 4152549479005499136 (RA=275.77381, Dec=-13.29435, G=17.69, dip_G=1.46 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zr(333215100000102):n=240,med=17.95,dip=2.22,rise=0.14 | zg(383101300014872):n=309,med=19.75,dip=1.25,rise=0.52 | zr(383201300027173):n=804,med=17.93,dip=2.44,rise=0.25 | zi(383301300034174):n=37,med=16.87,dip=1.63,rise=0.05 | zg(1376110300024294):n=1,med=20.51,dip=0.00,rise=0.00 | zr(1376210300040038):n=10,med=17.89,dip=1.21,rise=0.13
+  AllWISE: NONE
+
+=== Gaia DR4 2200035287286299904 (RA=335.71713, Dec=57.84639, G=18.43, dip_G=1.45 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : Gaia18dfx                     	VAR                           	                   	 18.400	 18.700
+  ZTF    : zg(1836105200013631):n=55,med=19.56,dip=0.52,rise=0.22 | zr(1836205200025369):n=94,med=18.43,dip=0.47,rise=0.12
+  AllWISE: NONE
+
+=== Gaia DR4 5536108360879566080 (RA=113.64069, Dec=-42.60361, G=16.36, dip_G=1.45 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "Gaia DR3 5536108360879566080","EB*",0.04894716325649203
+  VSX    : Gaia DR3 5536108360879566080  	E                             	    14.163000000000	 16.260	 17.770
+  ZTF    : 0 objects
+  AllWISE: J073433.76-423613.0	12.704	12.035	 9.595	 8.398
+
+=== Gaia DR4 4260391507906984320 (RA=281.15523, Dec=-0.28803, G=15.96, dip_G=1.44 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : MGAB-V750                     	UXOR                          	                   	 17.600	 20.500
+  ZTF    : zg(436116300013223):n=434,med=17.88,dip=1.93,rise=0.27 | zr(436216300028106):n=868,med=16.24,dip=2.40,rise=0.35 | zi(436316300115072):n=38,med=15.17,dip=0.27,rise=0.13 | zg(1481107300008055):n=19,med=18.06,dip=0.34,rise=0.26 | zr(1481207300017269):n=40,med=16.24,dip=0.36,rise=0.21
+  AllWISE: J184437.27-001716.8	 8.262	 7.610	 6.010	 4.505
+
+=== Gaia DR4 4313019322736878592 (RA=289.09551, Dec=12.30119, G=16.19, dip_G=1.43 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(540112400007619):n=102,med=19.95,dip=0.90,rise=0.52 | zi(540312300072803):n=43,med=15.23,dip=1.45,rise=0.06 | zg(1586103300004629):n=41,med=20.05,dip=1.05,rise=0.25 | zr(1586203300008859):n=67,med=16.90,dip=0.80,rise=0.11 | zr(540212400043033):n=398,med=16.88,dip=1.56,rise=0.18
+  AllWISE: J191622.90+121804.3	10.615	10.512	 9.686	 6.002
+
+=== Gaia DR4 5527898719873802624 (RA=126.17015, Dec=-40.62712, G=11.49, dip_G=1.43 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "IRAS 08228-4027","Y*O",0.17097538723222097; "Gaia DR3 5527898719873804544","Y*O",12.804500016256789
+  VSX    : ASAS J082441-4037.6           	MISC                          	  1815.000000000000	 11.490	  0.350
+  ZTF    : 0 objects
+  AllWISE: J082440.84-403737.6	 8.193	 7.698	 5.705	 2.731
+
+=== Gaia DR4 4096754353445216640 (RA=277.73648, Dec=-17.22126, G=17.31, dip_G=1.43 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(333106100091269):n=276,med=18.58,dip=2.28,rise=0.20 | zr(333206100055201):n=399,med=17.32,dip=1.54,rise=0.13
+  AllWISE: NONE
+
+=== Gaia DR4 5614497286478900352 (RA=117.68857, Dec=-24.60387, G=16.53, dip_G=1.41 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : GDS_J0750452-243613           	VAR                           	                   	 16.790	  2.140
+  ZTF    : 0 objects
+  AllWISE: J075045.25-243613.9	14.774	14.837	12.392	 8.926
+
+=== Gaia DR4 5239506230179086976 (RA=161.42541, Dec=-65.22936, G=17.91, dip_G=1.41 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J10454214-6513459","*",0.3598047399554148
+  VSX    : NONE
+  ZTF    : 0 objects
+  AllWISE: J104542.13-651345.8	13.074	12.644	11.953	 9.465
+
+=== Gaia DR4 5333640918188318848 (RA=173.46788, Dec=-63.21196, G=18.29, dip_G=1.41 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : "2MASS J11335231-6312430","Y*?",0.15261857063510104
+  VSX    : Gaia19bms                     	YSO                           	                   	 17.900	 19.600
+  ZTF    : 0 objects
+  AllWISE: J113352.33-631243.4	12.319	11.897	 7.263	 5.246
+
+=== Gaia DR4 4316286830761847552 (RA=293.37145, Dec=12.80083, G=18.27, dip_G=1.40 mag) ===
+  Skydex : SKIPPED (no local skydex clone)
+  SIMBAD : NONE
+  VSX    : NONE
+  ZTF    : zg(540110100040279):n=629,med=19.13,dip=1.45,rise=0.29 | zr(540210100042797):n=1081,med=18.02,dip=1.39,rise=0.42 | zi(540310100042795):n=28,med=17.52,dip=0.74,rise=0.36 | zg(1586101100028305):n=48,med=19.16,dip=1.20,rise=0.24 | zr(1586201100030043):n=22,med=18.14,dip=0.88,rise=0.25
+  AllWISE: NONE
