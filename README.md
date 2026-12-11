@@ -18,7 +18,7 @@ We query public sky surveys (**Gaia DR4**, **Pan-STARRS1 DR2**, **ZTF DR23 / SNA
 ```text
 astro-explorer/
 ├── README.md                              # Project overview and findings index
-├── METHODOLOGY.md                         # Vetting standards, provenance & artifact-rejection rules
+├── PROTOCOL.md（发现协议总纲）与 METHODOLOGY.md                         # Vetting standards, provenance & artifact-rejection rules
 ├── requirements.txt                       # Python dependencies
 ├── src/
 │   ├── fetch_gaia_ep.py                   # Gaia DR4 CDN77 HTTP-Range Parquet epoch photometry client
