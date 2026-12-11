@@ -53,7 +53,7 @@ python3 src/make_figure_2172315843236829312.py
 
 ## Scientific Standards
 
-Every finding in this repository adheres to the rules in [`METHODOLOGY.md`](METHODOLOGY.md):
+Every finding in this repository adheres to the discovery protocol in [`PROTOCOL.md`](PROTOCOL.md)（八环工作流+置信度阶梯）and the vetting rules in [`METHODOLOGY.md`](METHODOLOGY.md):
 - **Distinguish claim types**: new catalog object vs. unreported event on a known variable vs. unverified candidate vs. rejected artifact.
 - **No silent query failures**: timed-out or errored catalog lookups are logged explicitly and never treated as "no match".
 - **Full reproducibility**: coordinates, query dates, public data sources, raw files, and plotting/analysis scripts are committed alongside each dossier.
